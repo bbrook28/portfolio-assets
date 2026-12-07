@@ -1,5 +1,5 @@
 <link rel="canonical" href="https://benbrookgames.com/projects/sinners-gambit">
-<link rel="stylesheet" href="https://bbrook28.github.io/portfolio-assets/app/bb.css?v=5c95f0209d">
+<link rel="stylesheet" href="https://bbrook28.github.io/portfolio-assets/app/bb.css?v=9ad24510e1">
 <div class="bb-page cine sg" data-bb-nofold data-title="Sinners' Gambit · Ben Brook" data-description="Sinners' Gambit is a mobile version of my tabletop dice game, with the Seven Sins as stained glass windows." style="--bb-accent:#a35cff">
 
   <section class="cine-hero sh-hero sh-hero--room" data-sh-hero>
@@ -89,14 +89,48 @@
   <section class="cine-sec">
     <h2 class="cine-d">Now</h2>
     <div class="cs-text">
-      <p>Since November 30 I have been working on the main menu, a room where you sit at the Master's table by the light of two candles.</p>
+      <p>I am converting the whole board game for the phone, from the main menu to the table. When the game opens, the Master bows, the candles light the stained glass behind him and three dice land on the table.</p>
     </div>
     <div class="cs-row">
-      <figure class="cs-fig" style="--ar:.6813"><img data-bb-src="sg/case/room-blockout.png" data-bb-full="sg/case/room-blockout.png" data-bb-lightbox="sg-case" width="2082" height="3056" alt="Main menu blockout, with markings and guide lines"><figcaption>Main menu blockout.</figcaption></figure>
-      <figure class="cs-fig" style="--ar:.6491"><img data-bb-src="sg/case/table-blockout.png" data-bb-full="sg/case/table-blockout.png" data-bb-lightbox="sg-case" width="1931" height="2975" alt="Main menu blockout with the Master behind the table, with markings and guide lines"><figcaption>Main menu blockout, with the Master behind the table.</figcaption></figure>
-      <figure class="cs-fig" style="--ar:.4613"><img data-bb-src="sg/case/home-round5.png" data-bb-full="sg/case/home-round5.png" data-bb-lightbox="sg-case" width="1179" height="2556" alt="The main menu"><figcaption>The main menu in round 5 of the lettering, with the LAST MATCH link switched off.</figcaption></figure>
+      <figure class="cs-fig" style="--ar:.4613"><img data-bb-src="sg/case/menu-0330.png" data-bb-full="sg/case/menu-0330.png" data-bb-lightbox="sg-case" width="1179" height="2556" alt="The main menu: the Master playing the fiddle behind the table, three dice and the word Play"><figcaption>The main menu in version 0.33.0.</figcaption></figure>
+      <figure class="cs-fig" style="--ar:.5225"><div class="cs-clip"><video muted loop playsinline preload="none" data-bb-src="sg/case/menu-intro.mp4" data-bb-src-m="sg/case/menu-intro-m.mp4" data-bb-poster="sg/case/menu-intro.jpg" aria-label="The main menu as the game opens: the Master bows, the candles light and three dice land"></video></div><figcaption>The main menu as the game opens.</figcaption></figure>
+    </div>
+    <div class="cs-text">
+      <p>On the Sin pick screen each player sees one Sin at a time and swipes to the next. Each Sin is a stained glass window that moves.</p>
+    </div>
+    <div class="cs-row">
+      <figure class="cs-fig" style="--ar:.4613"><img data-bb-src="sg/case/sin-pick-lust.png" data-bb-full="sg/case/sin-pick-lust.png" data-bb-lightbox="sg-case" width="1179" height="2556" alt="The Sin pick screen showing Lust, her two abilities and the Take Lust button"><figcaption>Lust on the Sin pick screen.</figcaption></figure>
+      <figure class="cs-fig" style="--ar:.4615"><div class="cs-clip"><video muted loop playsinline preload="none" data-bb-src="sg/case/sin-pick.mp4" data-bb-src-m="sg/case/sin-pick-m.mp4" data-bb-poster="sg/case/sin-pick.jpg" aria-label="Swiping from Lust to Envy and back, opening Lust's rules, then Greed, taken by Player 1"></video></div><figcaption>Swiping between Sins, with Lust's rules open and Greed taken by Player 1.</figcaption></figure>
+    </div>
+    <div class="cs-text">
+      <p>At the table, dice no longer fly across the screen. A die that moves burns away where it is and forms again where it goes.</p>
+    </div>
+    <div class="cs-row">
+      <figure class="cs-fig" style="--ar:.4604"><div class="cs-clip"><video muted loop playsinline preload="none" data-bb-src="sg/case/dice-roll.mp4" data-bb-poster="sg/case/dice-roll.jpg" aria-label="Gluttony rolls five dice"></video></div><figcaption>Gluttony rolls five dice.</figcaption></figure>
+      <figure class="cs-fig" style="--ar:.4604"><div class="cs-clip"><video muted loop playsinline preload="none" data-bb-src="sg/case/dice-strike.mp4" data-bb-poster="sg/case/dice-strike.jpg" aria-label="Wrath strikes Gluttony, who lends Wrath a die"></video></div><figcaption>Wrath strikes Gluttony, who lends Wrath a die for two turns.</figcaption></figure>
+      <figure class="cs-fig" style="--ar:.4604"><div class="cs-clip"><video muted loop playsinline preload="none" data-bb-src="sg/case/dice-bust.mp4" data-bb-poster="sg/case/dice-bust.jpg" aria-label="Gluttony rolls a 1, a 1 and a 3 and goes to Purgatory"></video></div><figcaption>Every die shows 1, 2 or 3, and Gluttony goes to Purgatory.</figcaption></figure>
     </div>
   </section>
 
   <a class="cine-next" href="/projects/maplestory-classic" style="--c:#a6e35f"><img data-bb-src="fh/maps/forgotten-hollow.webp" alt="" aria-hidden="true"><div><span class="cine-label">Start again</span><strong>Forgotten Hollow</strong></div></a>
 </div>
+<script>
+
+(window.BB_COMPONENTS = window.BB_COMPONENTS || []).push(function (root, ctx) {
+  root.querySelectorAll('.cs-clip').forEach(function (fig) {
+    var v = fig.querySelector('video');
+    if (!v) return;
+    if (ctx.reduceMotion) {
+      v.controls = true; v.preload = 'metadata'; v.style.transition = 'none';
+      var show = function () { v.style.opacity = '1'; };
+      ['pause', 'waiting', 'stalled', 'playing'].forEach(function (ev) { v.addEventListener(ev, show); });
+      show();
+      return;
+    }
+    var play = function () { var p = v.play(); if (p && p.catch) p.catch(function () {}); };
+    if ('IntersectionObserver' in window) {
+      new IntersectionObserver(function (e) { if (e[0].isIntersecting) play(); else v.pause(); }, { threshold: 0.5 }).observe(fig);
+    } else play();
+  });
+});
+</script>
