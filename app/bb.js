@@ -1,4 +1,4 @@
-window.BB_HERO={"behemoth":"behemoth","bioshock-4":"bioshock-4","lonestar":"vr-title","maplestory-classic":"maplestory-classic","sinners-gambit":"sinners-gambit","sumo-scuffle":"sumo-scuffle","twd-retribution":"retribution","zoelie":"zoelie","wild-magic":"sumo-scuffle"};window.BB_CHROME={"header": "<a class=\"bb-skip\" href=\"#bb-main\">Skip to content</a>\n<header class=\"bb-header\" id=\"bbHeader\">\n  <div class=\"bb-header__inner\">\n    <a class=\"bb-brand\" href=\"/\"><b>Ben Brook</b><span>Level &amp; quest design</span></a>\n    <nav class=\"bb-nav\" aria-label=\"Main\">\n      <a href=\"/work\" data-path=\"/portfolio\">Work</a>\n      <a href=\"/about\" data-path=\"/about\">About</a>\n      <a href=\"/contact\" data-path=\"/contact\">Contact</a>\n      <a class=\"bb-nav__res\" href=\"https://bbrook28.github.io/portfolio-assets/resume/BenBrook_Resume.pdf\" target=\"_blank\" rel=\"noopener\">R\u00e9sum\u00e9</a>\n    </nav>\n    <button class=\"bb-burger\" type=\"button\" aria-label=\"Menu\" aria-expanded=\"false\" aria-controls=\"bbMobile\"><span></span><span></span></button>\n    <div class=\"bb-mobile\" id=\"bbMobile\">\n      <nav aria-label=\"Mobile\">\n        <a href=\"/\" data-path=\"/\">Home</a>\n        <a href=\"/work\" data-path=\"/portfolio\">Work</a>\n        <a href=\"/about\" data-path=\"/about\">About</a>\n        <a href=\"/contact\" data-path=\"/contact\">Contact</a>\n      </nav>\n      <div class=\"bb-mobile__foot\">\n        <a href=\"https://bbrook28.github.io/portfolio-assets/resume/BenBrook_Resume.pdf\" target=\"_blank\" rel=\"noopener\">R\u00e9sum\u00e9</a>\n        <a href=\"https://www.linkedin.com/in/benbrook12/\" target=\"_blank\" rel=\"noopener\">LinkedIn</a>\n        <a href=\"https://apps.apple.com/app/sumo-scuffle/id6826739085\" target=\"_blank\" rel=\"noopener\">App Store</a>\n        <a href=\"mailto:benbrookgames@gmail.com\">Email</a>\n      </div>\n    </div>\n  </div>\n</header>\n", "footer": "<footer class=\"bb-footer\">\n  <div class=\"bb-container\">\n    <span class=\"bb-footer__label\">Say hi</span>\n    <a class=\"bb-footer__mail\" href=\"mailto:benbrookgames@gmail.com\">benbrookgames<wbr>@gmail.com</a>\n    <div class=\"bb-footer__row\">\n      <span>\u00a9 <span data-bb-year>2026</span> Ben Brook \u00b7 Los Angeles</span>\n      <nav aria-label=\"Footer\">\n        <a href=\"/work\">Work</a>\n        <a href=\"/about\">About</a>\n        <a href=\"https://www.linkedin.com/in/benbrook12/\" target=\"_blank\" rel=\"noopener\">LinkedIn</a>\n        <a href=\"https://apps.apple.com/app/sumo-scuffle/id6826739085\" target=\"_blank\" rel=\"noopener\">App Store</a>\n        <a href=\"https://www.instagram.com/theoriginaldiabeto/\" target=\"_blank\" rel=\"noopener\">Instagram</a>\n      </nav>\n    </div>\n    <p class=\"bb-footer__legal\">Design documents, writing and site \u00a9 Ben Brook. Game art, footage and trademarks belong to their studios and publishers and are shown for portfolio purposes.</p>\n  </div>\n</footer>\n"};window.BB_UPDATED="December 2026";window.BB_ROUTES={"/":"home","/work":"portfolio","/about":"about","/contact":"contact","/projects/maplestory-classic":"maplestory-classic","/projects/bioshock-4":"bioshock-4","/projects/behemoth":"behemoth","/projects/the-walking-dead-saints-and-sinners-chapter-2":"twd-retribution","/projects/level-design-blockout-canceled-title":"lonestar","/projects/zoelie":"zoelie","/projects/game-design-pitch-deck":"bioshock-infinite-redux","/projects/sumo-scuffle":"sumo-scuffle","/projects/sinners-gambit":"sinners-gambit","/projects/hell-my-name-is-bubba":"hell-my-name-is-buba","/projects/beepo":"beepo"};window.BB_ALIASES={"wild-magic": "sumo-scuffle"};window.BB_CSSV="1063a3fffc";window.BB_W={"about/ben.jpg":800,"beepo/controls.jpg":1400,"beepo/puzzle-1.jpg":1800,"beepo/puzzle-2.jpg":1800,"beepo/puzzle-3.jpg":1800,"beepo/puzzle-4.jpg":1800,"beepo/puzzle-5.jpg":1800,"beepo/robots.jpg":1800,"behemoth/arch-1.jpg":2000,"behemoth/arch-2.jpg":1920,"behemoth/arch-3.jpg":1920,"behemoth/steam-1.jpg":1800,"behemoth/steam-2.jpg":1800,"behemoth/steam-3.jpg":1800,"behemoth/steam-4.jpg":1800,"behemoth/steam-5.jpg":1800,"bs4/next-wide.jpg":2760,"bsi/level-design-doc.jpg":2400,"bsi/slide-1.jpg":1500,"bsi/slide-2.jpg":1500,"bsi/slide-3.jpg":1500,"bsi/slide-4.jpg":1500,"bsi/slide-5.jpg":1500,"bsi/slide-6.jpg":1500,"bsi/slide-7.jpg":1500,"bsi/slide-8.jpg":1500,"buba/shot-1.jpg":1800,"buba/shot-2.jpg":1800,"buba/shot-3.jpg":1800,"buba/shot-4.jpg":1800,"buba/shot-5.jpg":1800,"buba/theme.jpg":1200,"covers/beepo-b.jpg":1347,"covers/beepo-ff.jpg":2000,"covers/beepo.jpg":1500,"covers/behemoth-boss.jpg":2000,"covers/behemoth-gematsu.jpg":1920,"covers/behemoth-key.jpg":2400,"covers/behemoth-sq.jpg":2000,"covers/bioshock-alt.jpg":1920,"covers/bioshock.jpg":1500,"covers/bld.jpg":2000,"covers/bsi-sq.jpg":2000,"covers/bsi.jpg":1920,"covers/bubba.jpg":1920,"covers/compass.jpg":2000,"covers/lonestar-sq.jpg":1301,"covers/maplestory.jpg":2000,"covers/scad-intel.jpg":1075,"covers/socal.jpg":2000,"covers/twd-sq.jpg":2000,"covers/twd-yt.jpg":1280,"covers/twd.jpg":2000,"covers/wildmagic.jpg":2000,"fh/compare/depths.webp":1600,"fh/compare/surface.webp":1600,"fh/craft/ledge-after.webp":1599,"fh/craft/ledge-before.webp":1599,"fh/crops/cave-fairy-sanctuary.webp":1280,"fh/crops/forgotten-hollow.webp":1280,"fh/crops/precipice-of-darkness.webp":1280,"fh/crops/primeval-forest-2.webp":1280,"fh/crops/the-end-of-fleeting-light.webp":1280,"fh/maps-annotated/another-sanctuary.webp":2400,"fh/maps-annotated/bygone-days.webp":800,"fh/maps-annotated/cave-fairy-sanctuary.webp":800,"fh/maps-annotated/cave-fairy-store.webp":800,"fh/maps-annotated/decayed-tunnel-1.webp":2400,"fh/maps-annotated/decayed-tunnel-2.webp":2400,"fh/maps-annotated/decayed-tunnel-3.webp":2308,"fh/maps-annotated/dilapidated-tomb.webp":2398,"fh/maps-annotated/forbidden-entrance.webp":2400,"fh/maps-annotated/forgotten-dungeon-tunnel.webp":1530,"fh/maps-annotated/forgotten-entrance-1.webp":2400,"fh/maps-annotated/forgotten-entrance-2.webp":2400,"fh/maps-annotated/forgotten-entrance-3.webp":2400,"fh/maps-annotated/forgotten-hollow.webp":2400,"fh/maps-annotated/hanging-gardens-of-rot.webp":2400,"fh/maps-annotated/lingering-regret.webp":2128,"fh/maps-annotated/perilous-descent-1.webp":1948,"fh/maps-annotated/perilous-descent-2.webp":1588,"fh/maps-annotated/perilous-descent-3.webp":1588,"fh/maps-annotated/precipice-of-darkness.webp":2400,"fh/maps-annotated/primeval-forest-1.webp":2400,"fh/maps-annotated/primeval-forest-2.webp":1408,"fh/maps-annotated/the-end-of-fleeting-light.webp":2400,"fh/maps-annotated/the-faded-canopy.webp":2308,"fh/maps-annotated/the-valley-of-death.webp":2400,"fh/maps/another-sanctuary.webp":2000,"fh/maps/bygone-days.webp":800,"fh/maps/cave-fairy-department-store.webp":800,"fh/maps/cave-fairy-sanctuary.webp":800,"fh/maps/cave-fairy-store.webp":800,"fh/maps/collision-of-ice-and-fire.webp":2000,"fh/maps/decayed-tunnel-1.webp":2000,"fh/maps/decayed-tunnel-2.webp":2000,"fh/maps/decayed-tunnel-3.webp":2000,"fh/maps/dilapidated-tomb.webp":2000,"fh/maps/forbidden-entrance.webp":2000,"fh/maps/forgotten-dungeon-tunnel.webp":1530,"fh/maps/forgotten-entrance-1.webp":2000,"fh/maps/forgotten-entrance-2.webp":2000,"fh/maps/forgotten-entrance-3.webp":2000,"fh/maps/forgotten-hollow.webp":2000,"fh/maps/hanging-gardens-of-rot.webp":2000,"fh/maps/lingering-regret.webp":2000,"fh/maps/perilous-descent-1.webp":1948,"fh/maps/perilous-descent-2.webp":1588,"fh/maps/perilous-descent-3.webp":1588,"fh/maps/precipice-of-darkness.webp":2000,"fh/maps/primeval-forest-1.webp":2000,"fh/maps/primeval-forest-2.webp":1408,"fh/maps/primeval-forest-3.webp":2000,"fh/maps/someone-elses-grave.webp":1408,"fh/maps/the-end-of-fleeting-light.webp":2000,"fh/maps/the-faded-canopy.webp":2000,"fh/maps/the-valley-of-death.webp":2000,"fh/official-header-m.webp":1000,"fh/official-header.webp":1920,"home/composite-m.webp":1000,"home/composite.webp":1800,"level/beh/loop-poster.jpg":1280,"level/fh/loop-poster.jpg":1280,"level/flat/behemoth.jpg":1440,"level/flat/bioshock-4.jpg":1440,"level/flat/maplestory-classic.jpg":1440,"level/flat/retribution.jpg":1440,"level/flat/sinners-gambit.jpg":1440,"level/flat/sumo-scuffle.jpg":1440,"level/flat/vr-title.jpg":1440,"level/flat/zoelie.jpg":1440,"level/sumo/crowd.webp":2048,"level/sumo/dance-gawa-banzai.webp":1520,"level/sumo/dance-tomo-spin.webp":1520,"level/sumo/dance-umi-belly.webp":1520,"level/sumo/dance-yama-shiko.webp":1520,"level/twd/loop-poster.jpg":1280,"level/tx/beh-ceil.webp":1024,"level/tx/beh-floor.webp":1024,"level/tx/beh-wall.webp":1024,"level/tx/bs4-steel.webp":1024,"level/tx/fh-earth.webp":1024,"level/tx/fh-rock.webp":1024,"level/tx/sg-vault.webp":1024,"level/tx/sg-wall.webp":1024,"level/tx/sg-wood.webp":1024,"level/tx/sumo-folds.webp":1024,"level/tx/sumo-sand.webp":1024,"level/tx/sumo-wood.webp":1024,"level/tx/twd-concrete.webp":1024,"level/tx/twd-metal.webp":1024,"level/tx/twd-ply.webp":1024,"level/tx/vr-grey.webp":1024,"level/tx/zoe-boards.webp":1024,"level/tx/zoe-cobble.webp":1024,"level/tx/zoe-grass.webp":1024,"level/tx/zoe-plaster.webp":1024,"level/zoe/sueno-imag.webp":879,"level/zoe/sueno.webp":879,"lonestar/map-courthouse-gameplay.jpg":1016,"lonestar/map-courthouse-overview.jpg":1016,"lonestar/map-courthouse-tunnel.jpg":1800,"lonestar/map-police-exterior.jpg":1319,"lonestar/map-police-gameplay.jpg":1325,"lonestar/map-police-overview.jpg":1319,"lonestar/map-police-tunnel.jpg":1325,"lonestar/reference-board.jpg":1067,"lonestar/shot-00.jpg":1920,"lonestar/shot-01.jpg":1920,"lonestar/shot-02.jpg":1920,"lonestar/shot-03.jpg":1920,"lonestar/shot-04.jpg":1920,"lonestar/shot-05.jpg":1920,"lonestar/shot-06.jpg":1920,"lonestar/shot-07.jpg":1920,"lonestar/shot-08.jpg":1920,"lonestar/shot-09.jpg":1920,"lonestar/shot-10.jpg":1920,"lonestar/shot-11.jpg":1920,"lonestar/shot-12.jpg":1920,"lonestar/shot-13.jpg":1920,"lonestar/shot-14.jpg":1920,"lonestar/shot-15.jpg":1920,"lonestar/shot-16.jpg":1920,"lonestar/shot-17.jpg":1920,"lonestar/shot-18.jpg":1920,"lonestar/shot-19.jpg":1920,"lonestar/shot-20.jpg":1920,"lonestar/shot-21.jpg":1920,"lonestar/shot-22.jpg":1920,"lonestar/shot-23.jpg":1920,"lonestar/shot-24.jpg":1920,"lonestar/shot-25.jpg":1920,"lonestar/shot-26.jpg":1920,"lonestar/shot-27.jpg":1920,"lonestar/shot-28.jpg":1920,"lonestar/shot-29.jpg":1920,"sg/blockout-plan.jpg":1400,"sg/card-m.jpg":1080,"sg/card.jpg":1960,"sg/case/home-round5.png":1179,"sg/case/master-review-sheet.png":2570,"sg/case/menu-0330.png":1179,"sg/case/play-shine-crop.png":1320,"sg/case/room-blockout.png":2082,"sg/case/sin-pick-lust.png":1179,"sg/case/table-blockout.png":1931,"sg/case/tabletop-box.jpg":1800,"sg/case/tabletop-dice.jpg":1800,"sg/case/tabletop-rulebook.jpg":1800,"sg/case/tabletop-sin-cards.jpg":1800,"sg/case/turn-after-roll.png":1080,"sg/case/v1-audit-sheet.png":1990,"sg/case/v1-sheet.png":1990,"social/beepo.jpg":2400,"social/behemoth.jpg":2400,"social/bioshock-4.jpg":2400,"social/bioshock-infinite-redux.jpg":2400,"social/hell-my-name-is-buba.jpg":2400,"social/level-behemoth.jpg":1200,"social/level-bioshock-4.jpg":1200,"social/level-home.jpg":1200,"social/level-maplestory-classic.jpg":1200,"social/level-retribution.jpg":1200,"social/level-sinners-gambit.jpg":1200,"social/level-sumo-scuffle.jpg":1200,"social/level-vr-title.jpg":1200,"social/level-zoelie.jpg":1200,"social/lonestar.jpg":2400,"social/maplestory-classic.jpg":2400,"social/share-2026.jpg":1500,"social/share.jpg":2400,"social/sumo-scuffle.jpg":2400,"social/twd-retribution.jpg":2400,"social/wild-magic.jpg":2400,"social/zoelie.jpg":2400,"sumo/act-bowling.jpg":1600,"sumo/act-drum.jpg":1600,"sumo/act-king.jpg":1600,"sumo/act-slam.jpg":1600,"sumo/act-steal.jpg":1600,"sumo/act-winter.jpg":1600,"sumo/bowling.jpg":1920,"sumo/feast-1.jpg":1920,"sumo/feast-slam.jpg":1920,"sumo/header.jpg":2400,"sumo/keepaway.jpg":1920,"sumo/keyart.jpg":2400,"sumo/king.jpg":1920,"sumo/menu.jpg":1920,"sumo/promo-keyart.jpg":1600,"sumo/promo-king.jpg":1600,"sumo/promo-stack.jpg":1600,"sumo/promo-stampede.jpg":1600,"sumo/promo-stunned.jpg":1600,"sumo/staged-climax.jpg":1600,"sumo/staged-impact.jpg":1600,"sumo/staged-knockback.jpg":1600,"sumo/store-01-feast.jpg":2400,"sumo/store-02-feast.jpg":2400,"sumo/store-03-king.jpg":2400,"sumo/store-04-keepaway.jpg":2400,"sumo/store-05-bowling.jpg":2400,"sumo/store-06-menu.jpg":2400,"sumo/trailer-poster.jpg":1280,"sumo/trailer-v7d-poster.jpg":1280,"twd/camp-duplex-top.jpg":1530,"twd/camp-duplex.jpg":1800,"twd/camp-hotel-1.jpg":1375,"twd/camp-hotel-2.jpg":1375,"twd/camp-industrial-1-top.jpg":1390,"twd/camp-industrial-2-interior.jpg":1415,"twd/camp-industrial-2.jpg":1505,"twd/camp-mafia-top.jpg":1388,"twd/camp-mansion-night.jpg":1500,"twd/camp-mansion-top.jpg":1501,"twd/camp-mvp-courtyard.jpg":1501,"twd/camp-school-interior.jpg":1388,"twd/camp-school.jpg":1388,"twd/chainsaw/add-gas.jpg":1280,"twd/chainsaw/bounce-car.jpg":1280,"twd/chainsaw/ripcord-start.jpg":1280,"twd/chainsaw/sever-bone.jpg":1280,"twd/chainsaw/sever-meat.jpg":1280,"twd/chainsaw/sever-stuck.jpg":1280,"twd/chainsaw/throttle-held.jpg":1280,"twd/eradicator-hallway.jpg":1800,"twd/exile-dialogue-graph.jpg":1800,"twd/exile-order-journal.jpg":840,"twd/exile-order-ui-1.jpg":1800,"twd/exile-order-ui-2.jpg":1800,"twd/foothold-bastion.jpg":1800,"twd/foothold-bywater.jpg":1800,"twd/foothold-hotel-balcony.jpg":1800,"twd/foothold-hotel-dining.jpg":1280,"twd/foothold-hotel-tables.jpg":1280,"twd/foothold-lumberyard-merchant.jpg":1800,"twd/foothold-memorial-lane-day.jpg":1800,"twd/foothold-memorial-lane.jpg":1800,"twd/foothold-merchant-table.jpg":1800,"twd/foothold-shallows.jpg":1800,"twd/grenade-blast.jpg":1800,"twd/grenadier-blueprint.jpg":1638,"twd/grenadier-lineup-1.jpg":1800,"twd/grenadier-lineup-2.jpg":1800,"twd/mission2-order-box.jpg":1080,"twd/mission2-scissors.jpg":1080,"twd/night-backpack.jpg":1800,"twd/night-body-barrels.jpg":1800,"twd/night-body-truck.jpg":1800,"twd/patricia.jpg":1600,"twd/weapon-chainsaw.jpg":1600,"twd/weapon-gunfire.jpg":1600,"twd/weapon-silencer.jpg":1600,"wildmagic/arena-top.jpg":1800,"wildmagic/combat.jpg":1213,"wildmagic/controls-keys.jpg":1400,"wildmagic/controls-pad.jpg":1400,"wildmagic/enemies.jpg":1213,"zoelie/1.jpg":1400,"zoelie/12.jpg":1400,"zoelie/13.jpg":1400,"zoelie/4.jpg":1400,"zoelie/8.jpg":1400,"zoelie/blockout-1.jpg":1380,"zoelie/blockout-2.jpg":1394,"zoelie/blockout-3.jpg":1401,"zoelie/blockout-4.jpg":1392,"zoelie/concept-church.jpg":2400,"zoelie/form-bridge.jpg":1280,"zoelie/form-imagination.jpg":1200,"zoelie/glide.jpg":960,"zoelie/hero-first.jpg":1280,"zoelie/level1-alleys.jpg":1487,"zoelie/sneak.jpg":960,"zoelie/trailer-33.jpg":1280,"zoelie/trailer-41.jpg":1280,"zoelie/trailer-53.jpg":1280,"zoelie/trailer-57.jpg":1280,"zoelie/trailer-77.jpg":1280,"zoelie/trailer-8.jpg":1280};
+window.BB_HERO={"behemoth":"behemoth","bioshock-4":"bioshock-4","lonestar":"vr-title","maplestory-classic":"maplestory-classic","sinners-gambit":"sinners-gambit","sumo-scuffle":"sumo-scuffle","twd-retribution":"retribution","zoelie":"zoelie","wild-magic":"sumo-scuffle"};window.BB_CHROME={"header": "<a class=\"bb-skip\" href=\"#bb-main\">Skip to content</a>\n<header class=\"bb-header\" id=\"bbHeader\">\n  <div class=\"bb-header__inner\">\n    <a class=\"bb-brand\" href=\"/\"><b>Ben Brook</b><span>Level &amp; quest design</span></a>\n    <nav class=\"bb-nav\" aria-label=\"Main\">\n      <a href=\"/work\" data-path=\"/portfolio\">Work</a>\n      <a href=\"/about\" data-path=\"/about\">About</a>\n      <a href=\"/contact\" data-path=\"/contact\">Contact</a>\n      <a class=\"bb-nav__res\" href=\"https://bbrook28.github.io/portfolio-assets/resume/BenBrook_Resume.pdf\" target=\"_blank\" rel=\"noopener\">R\u00e9sum\u00e9</a>\n    </nav>\n    <button class=\"bb-burger\" type=\"button\" aria-label=\"Menu\" aria-expanded=\"false\" aria-controls=\"bbMobile\"><span></span><span></span></button>\n    <div class=\"bb-mobile\" id=\"bbMobile\">\n      <nav aria-label=\"Mobile\">\n        <a href=\"/\" data-path=\"/\">Home</a>\n        <a href=\"/work\" data-path=\"/portfolio\">Work</a>\n        <a href=\"/about\" data-path=\"/about\">About</a>\n        <a href=\"/contact\" data-path=\"/contact\">Contact</a>\n      </nav>\n      <div class=\"bb-mobile__foot\">\n        <a href=\"https://bbrook28.github.io/portfolio-assets/resume/BenBrook_Resume.pdf\" target=\"_blank\" rel=\"noopener\">R\u00e9sum\u00e9</a>\n        <a href=\"https://www.linkedin.com/in/benbrook12/\" target=\"_blank\" rel=\"noopener\">LinkedIn</a>\n        <a href=\"https://apps.apple.com/app/sumo-scuffle/id6826739085\" target=\"_blank\" rel=\"noopener\">App Store</a>\n        <a href=\"mailto:benbrookgames@gmail.com\">Email</a>\n      </div>\n    </div>\n  </div>\n</header>\n", "footer": "<footer class=\"bb-footer\">\n  <div class=\"bb-container\">\n    <span class=\"bb-footer__label\">Say hi</span>\n    <a class=\"bb-footer__mail\" href=\"mailto:benbrookgames@gmail.com\">benbrookgames<wbr>@gmail.com</a>\n    <div class=\"bb-footer__row\">\n      <span>\u00a9 <span data-bb-year>2026</span> Ben Brook \u00b7 Los Angeles</span>\n      <nav aria-label=\"Footer\">\n        <a href=\"/work\">Work</a>\n        <a href=\"/about\">About</a>\n        <a href=\"https://www.linkedin.com/in/benbrook12/\" target=\"_blank\" rel=\"noopener\">LinkedIn</a>\n        <a href=\"https://apps.apple.com/app/sumo-scuffle/id6826739085\" target=\"_blank\" rel=\"noopener\">App Store</a>\n        <a href=\"https://www.instagram.com/theoriginaldiabeto/\" target=\"_blank\" rel=\"noopener\">Instagram</a>\n      </nav>\n    </div>\n    <p class=\"bb-footer__legal\">Design documents, writing and site \u00a9 Ben Brook. Game art, footage and trademarks belong to their studios and publishers and are shown for portfolio purposes.</p>\n  </div>\n</footer>\n"};window.BB_UPDATED="December 2026";window.BB_ROUTES={"/":"home","/work":"portfolio","/about":"about","/contact":"contact","/projects/maplestory-classic":"maplestory-classic","/projects/bioshock-4":"bioshock-4","/projects/behemoth":"behemoth","/projects/the-walking-dead-saints-and-sinners-chapter-2":"twd-retribution","/projects/level-design-blockout-canceled-title":"lonestar","/projects/zoelie":"zoelie","/projects/game-design-pitch-deck":"bioshock-infinite-redux","/projects/sumo-scuffle":"sumo-scuffle","/projects/sinners-gambit":"sinners-gambit","/projects/hell-my-name-is-bubba":"hell-my-name-is-buba","/projects/beepo":"beepo"};window.BB_ALIASES={"wild-magic": "sumo-scuffle"};window.BB_CSSV="a2ae5250a0";window.BB_W={"about/ben.jpg":800,"beepo/controls.jpg":1400,"beepo/puzzle-1.jpg":1800,"beepo/puzzle-2.jpg":1800,"beepo/puzzle-3.jpg":1800,"beepo/puzzle-4.jpg":1800,"beepo/puzzle-5.jpg":1800,"beepo/robots.jpg":1800,"behemoth/arch-1.jpg":2000,"behemoth/arch-2.jpg":1920,"behemoth/arch-3.jpg":1920,"behemoth/steam-1.jpg":1800,"behemoth/steam-2.jpg":1800,"behemoth/steam-3.jpg":1800,"behemoth/steam-4.jpg":1800,"behemoth/steam-5.jpg":1800,"bs4/next-wide.jpg":2760,"bsi/level-design-doc.jpg":2400,"bsi/slide-1.jpg":1500,"bsi/slide-2.jpg":1500,"bsi/slide-3.jpg":1500,"bsi/slide-4.jpg":1500,"bsi/slide-5.jpg":1500,"bsi/slide-6.jpg":1500,"bsi/slide-7.jpg":1500,"buba/shot-1.jpg":1800,"buba/shot-2.jpg":1800,"buba/shot-3.jpg":1800,"buba/shot-4.jpg":1800,"buba/shot-5.jpg":1800,"covers/beepo.jpg":1500,"covers/behemoth-boss.jpg":2000,"covers/behemoth-key.jpg":2400,"covers/bioshock.jpg":1500,"covers/bsi.jpg":1920,"covers/bubba.jpg":1920,"covers/twd.jpg":2000,"fh/maps-annotated/decayed-tunnel-3.webp":2308,"fh/maps-annotated/dilapidated-tomb.webp":2398,"fh/maps-annotated/forgotten-hollow.webp":2400,"fh/maps-annotated/hanging-gardens-of-rot.webp":2400,"fh/maps-annotated/lingering-regret.webp":2128,"fh/maps-annotated/precipice-of-darkness.webp":2400,"fh/maps/another-sanctuary.webp":2000,"fh/maps/forgotten-hollow.webp":2000,"fh/maps/hanging-gardens-of-rot.webp":2000,"fh/maps/primeval-forest-1.webp":2000,"fh/maps/someone-elses-grave.webp":1408,"fh/maps/the-end-of-fleeting-light.webp":2000,"fh/official-header.webp":1920,"level/beh/loop-poster.jpg":1280,"level/fh/loop-poster.jpg":1280,"level/flat/behemoth.jpg":1440,"level/flat/bioshock-4.jpg":1440,"level/flat/maplestory-classic.jpg":1440,"level/flat/retribution.jpg":1440,"level/flat/sinners-gambit.jpg":1440,"level/flat/sumo-scuffle.jpg":1440,"level/flat/vr-title.jpg":1440,"level/flat/zoelie.jpg":1440,"level/sumo/crowd.webp":2048,"level/sumo/dance-gawa-banzai.webp":1520,"level/sumo/dance-tomo-spin.webp":1520,"level/sumo/dance-umi-belly.webp":1520,"level/sumo/dance-yama-shiko.webp":1520,"level/twd/loop-poster.jpg":1280,"level/tx/beh-ceil.webp":1024,"level/tx/beh-floor.webp":1024,"level/tx/beh-wall.webp":1024,"level/tx/bs4-steel.webp":1024,"level/tx/fh-earth.webp":1024,"level/tx/fh-rock.webp":1024,"level/tx/sg-vault.webp":1024,"level/tx/sg-wall.webp":1024,"level/tx/sg-wood.webp":1024,"level/tx/sumo-folds.webp":1024,"level/tx/sumo-sand.webp":1024,"level/tx/sumo-wood.webp":1024,"level/tx/twd-concrete.webp":1024,"level/tx/twd-metal.webp":1024,"level/tx/twd-ply.webp":1024,"level/tx/vr-grey.webp":1024,"level/tx/zoe-boards.webp":1024,"level/tx/zoe-cobble.webp":1024,"level/tx/zoe-grass.webp":1024,"level/tx/zoe-plaster.webp":1024,"level/zoe/sueno-imag.webp":879,"level/zoe/sueno.webp":879,"lonestar/map-courthouse-gameplay.jpg":1016,"lonestar/map-courthouse-overview.jpg":1016,"lonestar/map-police-exterior.jpg":1319,"lonestar/map-police-gameplay.jpg":1325,"lonestar/map-police-overview.jpg":1319,"lonestar/map-police-tunnel.jpg":1325,"lonestar/shot-02.jpg":1920,"lonestar/shot-05.jpg":1920,"lonestar/shot-08.jpg":1920,"lonestar/shot-12.jpg":1920,"lonestar/shot-18.jpg":1920,"lonestar/shot-23.jpg":1920,"lonestar/shot-26.jpg":1920,"sg/blockout-plan.jpg":1400,"sg/card-m.jpg":1080,"sg/card.jpg":1960,"sg/case/menu-0330.png":1179,"sg/case/sin-pick-lust.png":1179,"sg/case/tabletop-box.jpg":1800,"sg/case/tabletop-dice.jpg":1800,"sg/case/tabletop-rulebook.jpg":1800,"sg/case/tabletop-sin-cards.jpg":1800,"sg/case/turn-after-roll.png":1080,"sg/case/v1-sheet.png":1990,"social/beepo.jpg":2400,"social/behemoth.jpg":2400,"social/bioshock-4.jpg":2400,"social/bioshock-infinite-redux.jpg":2400,"social/hell-my-name-is-buba.jpg":2400,"social/level-behemoth.jpg":1200,"social/level-bioshock-4.jpg":1200,"social/level-home.jpg":1200,"social/level-maplestory-classic.jpg":1200,"social/level-retribution.jpg":1200,"social/level-sinners-gambit.jpg":1200,"social/level-sumo-scuffle.jpg":1200,"social/level-vr-title.jpg":1200,"social/level-zoelie.jpg":1200,"social/lonestar.jpg":2400,"social/maplestory-classic.jpg":2400,"social/share-2026.jpg":1500,"social/share.jpg":2400,"social/sumo-scuffle.jpg":2400,"social/twd-retribution.jpg":2400,"social/wild-magic.jpg":2400,"social/zoelie.jpg":2400,"sumo/act-bowling.jpg":1600,"sumo/act-drum.jpg":1600,"sumo/act-king.jpg":1600,"sumo/act-slam.jpg":1600,"sumo/act-steal.jpg":1600,"sumo/act-winter.jpg":1600,"sumo/header.jpg":2400,"sumo/keyart.jpg":2400,"sumo/promo-keyart.jpg":1600,"sumo/promo-king.jpg":1600,"sumo/promo-stack.jpg":1600,"sumo/promo-stampede.jpg":1600,"sumo/promo-stunned.jpg":1600,"sumo/staged-climax.jpg":1600,"sumo/staged-impact.jpg":1600,"sumo/staged-knockback.jpg":1600,"sumo/store-01-feast.jpg":2400,"sumo/store-02-feast.jpg":2400,"sumo/store-03-king.jpg":2400,"sumo/store-04-keepaway.jpg":2400,"sumo/store-05-bowling.jpg":2400,"sumo/store-06-menu.jpg":2400,"sumo/trailer-v7d-poster.jpg":1280,"twd/camp-duplex-top.jpg":1530,"twd/camp-duplex.jpg":1800,"twd/camp-hotel-1.jpg":1375,"twd/camp-industrial-1-top.jpg":1390,"twd/camp-mafia-top.jpg":1388,"twd/camp-mansion-night.jpg":1500,"twd/camp-mansion-top.jpg":1501,"twd/chainsaw/add-gas.jpg":1280,"twd/chainsaw/bounce-car.jpg":1280,"twd/chainsaw/ripcord-start.jpg":1280,"twd/chainsaw/sever-bone.jpg":1280,"twd/chainsaw/sever-meat.jpg":1280,"twd/chainsaw/sever-stuck.jpg":1280,"twd/chainsaw/throttle-held.jpg":1280,"twd/eradicator-hallway.jpg":1800,"twd/exile-order-journal.jpg":840,"twd/foothold-bastion.jpg":1800,"twd/foothold-bywater.jpg":1800,"twd/foothold-hotel-balcony.jpg":1800,"twd/foothold-hotel-dining.jpg":1280,"twd/foothold-hotel-tables.jpg":1280,"twd/foothold-lumberyard-merchant.jpg":1800,"twd/foothold-memorial-lane-day.jpg":1800,"twd/foothold-memorial-lane.jpg":1800,"twd/foothold-merchant-table.jpg":1800,"twd/foothold-shallows.jpg":1800,"twd/grenade-blast.jpg":1800,"twd/grenadier-blueprint.jpg":1638,"twd/grenadier-lineup-2.jpg":1800,"twd/mission2-order-box.jpg":1080,"twd/mission2-scissors.jpg":1080,"twd/night-backpack.jpg":1800,"twd/night-body-barrels.jpg":1800,"twd/night-body-truck.jpg":1800,"twd/patricia.jpg":1600,"zoelie/1.jpg":1400,"zoelie/12.jpg":1400,"zoelie/4.jpg":1400,"zoelie/8.jpg":1400,"zoelie/blockout-1.jpg":1380,"zoelie/blockout-2.jpg":1394,"zoelie/blockout-3.jpg":1401,"zoelie/blockout-4.jpg":1392,"zoelie/concept-church.jpg":2400,"zoelie/form-bridge.jpg":1280,"zoelie/form-imagination.jpg":1200,"zoelie/glide.jpg":960,"zoelie/hero-first.jpg":1280,"zoelie/level1-alleys.jpg":1487,"zoelie/sneak.jpg":960,"zoelie/trailer-77.jpg":1280};
 (function () {
   'use strict';
   if (/^\/projects\/?$/.test(location.pathname)) { location.replace('/work'); return; }
@@ -88,13 +88,12 @@ window.BB_HERO={"behemoth":"behemoth","bioshock-4":"bioshock-4","lonestar":"vr-t
     root.querySelectorAll('[data-bb-src]').forEach(function (el) {
       var key = (small && el.getAttribute('data-bb-src-m')) || el.getAttribute('data-bb-src');
       if (el.tagName === 'IMG') {
-        if (!el.hasAttribute('loading') && !el.closest('.bb-hero, .bb-pcard--feature')) el.setAttribute('loading', 'lazy');
+        if (!el.hasAttribute('loading')) el.setAttribute('loading', 'lazy');
         el.setAttribute('decoding', 'async');
       }
       el.setAttribute('src', assetUrl(key));
       var ow = (window.BB_W || {})[key];
-      if (el.tagName === 'IMG' && ow && !(window.BB_ASSETS || {})[key] && !el.hasAttribute('srcset') &&
-          !el.closest('.bb-tile__media--sprite, .cine-node, .cine-chain, .cine-built__pic--sprites, .cine-spot__art, .bb-layer--pixel, .sh-cast__m, .hp__ch--px')) {
+      if (el.tagName === 'IMG' && ow && !(window.BB_ASSETS || {})[key] && !el.hasAttribute('srcset')) {
         var stem = (window.BB_ASSET_BASE || '') + '_w/' + key.replace(/\.[^.]+$/, '');
         var set = [640, 1280, 1920].filter(function (w) { return w < ow; }).map(function (w) { return stem + '-' + w + '.webp ' + w + 'w'; });
         set.push(assetUrl(key) + ' ' + ow + 'w');
@@ -211,7 +210,6 @@ window.BB_HERO={"behemoth":"behemoth","bioshock-4":"bioshock-4","lonestar":"vr-t
     setInert(false, lb);
     if (lbReturn) lbReturn.focus();
   }
-  window.bbOpenLightbox = openLightbox;
   function initLightbox(root) {
     root.querySelectorAll('[data-bb-lightbox]').forEach(function (el) {
       if (!el.hasAttribute('tabindex') && el.tagName !== 'A' && el.tagName !== 'BUTTON') el.setAttribute('tabindex', '0');
@@ -229,52 +227,6 @@ window.BB_HERO={"behemoth":"behemoth","bioshock-4":"bioshock-4","lonestar":"vr-t
       var set = function () { c.style.setProperty('--pos', input.value + '%'); };
       input.addEventListener('input', set);
       set();
-    });
-  }
-  function initMore(root) {
-    root.querySelectorAll('[data-bb-more]').forEach(function (box) {
-      var btn = box.querySelector('.bb-more__toggle'), grid = box.querySelector('.bb-more__grid');
-      var label = btn.textContent;
-      box.setOpen = function (open) {
-        grid.hidden = !open; btn.setAttribute('aria-expanded', open ? 'true' : 'false');
-        btn.textContent = open ? 'Hide these projects' : label;
-        box.classList.toggle('is-open', open);
-        if (open) grid.querySelectorAll('.bb-reveal').forEach(function (el) { el.classList.add('is-in'); });
-      };
-      btn.addEventListener('click', function () { box.setOpen(grid.hidden); });
-    });
-  }
-  function initFilter(root) {
-    root.querySelectorAll('[data-bb-filter]').forEach(function (bar) {
-      var grids = document.querySelectorAll(bar.getAttribute('data-bb-filter'));
-      if (!grids.length) return;
-      var buttons = bar.querySelectorAll('button[data-filter]');
-      var apply = function (f) {
-        buttons.forEach(function (b) {
-          var on = b.getAttribute('data-filter') === f;
-          b.classList.toggle('is-active', on);
-          b.setAttribute('aria-pressed', on ? 'true' : 'false');
-        });
-        grids.forEach(function (grid) {
-          var shown = 0;
-          grid.querySelectorAll('[data-tags]').forEach(function (card) {
-            var tags = ' ' + card.getAttribute('data-tags') + ' ';
-            var hide = f !== 'all' && tags.indexOf(' ' + f + ' ') === -1;
-            card.classList.toggle('is-hidden', hide);
-            if (!hide) shown++;
-          });
-          var more = grid.closest('[data-bb-more]');
-          if (more && f !== 'all' && shown && more.setOpen) more.setOpen(true);
-        });
-      };
-      buttons.forEach(function (b) {
-        b.addEventListener('click', function () {
-          apply(b.getAttribute('data-filter'));
-          if (history.replaceState) history.replaceState(null, '', '#' + b.getAttribute('data-filter'));
-        });
-      });
-      var initial = location.hash.slice(1);
-      apply(bar.querySelector('button[data-filter="' + initial + '"]') ? initial : 'all');
     });
   }
   function initForms(root) {
@@ -299,44 +251,8 @@ window.BB_HERO={"behemoth":"behemoth","bioshock-4":"bioshock-4","lonestar":"vr-t
       });
     });
   }
-  var finePointer = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
-  function store(key, val) {
-    try {
-      if (val === undefined) return window.sessionStorage.getItem(key);
-      window.sessionStorage.setItem(key, val);
-    } catch (e) { return null; }
-  }
-  function initTabs(root) {
-    (root || document).querySelectorAll('.bb-section--tabs').forEach(function (sec) {
-      var bar = sec.querySelector('.bb-tabs__bar'), panels = sec.querySelectorAll(':scope > .bb-tab');
-      if (!bar || bar.childElementCount) return;
-      function show(i, focus) {
-        panels.forEach(function (p, j) { p.hidden = j !== i; bar.children[j].setAttribute('aria-selected', j === i ? 'true' : 'false'); bar.children[j].tabIndex = j === i ? 0 : -1; });
-        if (focus) bar.children[i].focus();
-        panels[i].querySelectorAll('.bb-reveal, .bb-reveal-img').forEach(function (el) { el.classList.add('is-in', 'is-visible'); });
-        window.dispatchEvent(new Event('resize'));
-      }
-      panels.forEach(function (p, i) {
-        var b = document.createElement('button'); b.type = 'button'; b.className = 'bb-tabs__btn'; b.setAttribute('role', 'tab');
-        b.textContent = p.getAttribute('data-tab');
-        b.addEventListener('click', function () { show(i); });
-        b.addEventListener('keydown', function (e) { var d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0; if (d) { e.preventDefault(); show((i + d + panels.length) % panels.length, true); } });
-        bar.appendChild(b); p.setAttribute('role', 'tabpanel'); p._show = function () { show(i); };
-      });
-      var h = location.hash && sec.querySelector(location.hash.replace(/[^#\w-]/g, ''));
-      var start = 0; panels.forEach(function (p, i) { if (h && (p === h || p.contains(h))) start = i; });
-      show(start);
-    });
-  }
-  document.addEventListener('click', function (e) {
-    var a = e.target.closest && e.target.closest('[data-tab-go]'); if (!a) return;
-    var p = [].find.call(document.querySelectorAll('.bb-tab'), function (t) { return t.getAttribute('data-tab') === a.getAttribute('data-tab-go'); });
-    if (!p || !p._show) return; e.preventDefault(); p._show();
-    var sec = p.closest('section'); window.scrollTo({ top: sec.getBoundingClientRect().top + scrollY - 40, behavior: reduceMotion ? 'auto' : 'smooth' });
-  });
   function initQuietVideos(root) {
     root.querySelectorAll('video:not([controls])').forEach(function (v) {
-      if (v.closest('.home-clip')) return;
       v.setAttribute('disablepictureinpicture', ''); v.setAttribute('disableremoteplayback', '');
       var poster = v.getAttribute('poster');
       if (poster) {
@@ -349,154 +265,6 @@ window.BB_HERO={"behemoth":"behemoth","bioshock-4":"bioshock-4","lonestar":"vr-t
       var t;
       v.addEventListener('playing', function () { clearTimeout(t); t = setTimeout(function () { v.style.opacity = '1'; }, 1000); });
       ['waiting', 'pause', 'stalled'].forEach(function (ev) { v.addEventListener(ev, function () { clearTimeout(t); v.style.opacity = '0'; }); });
-    });
-  }
-  function initNoZoom(root) {
-    root.querySelectorAll('[data-bp-toy], [data-buba-toy], [data-wm-toy]').forEach(function (el) {
-      var last = 0;
-      el.addEventListener('touchend', function (e) {
-        var now = Date.now(), quick = now - last < 400;
-        last = now;
-        if (!quick || e.touches.length || e.target.closest('input[switch], label')) return;
-        e.preventDefault();
-        var t = e.target.closest('button, a');
-        if (t) t.click();
-      }, { passive: false });
-    });
-  }
-  function initLive(root) {
-    if (Date.now() < Date.UTC(2026, 10, 18, 19)) return;
-    root.querySelectorAll('[data-bb-live]').forEach(function (el) { el.textContent = el.getAttribute('data-bb-live'); });
-  }
-  var finePtr = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
-  function initPins(root) {
-    var plates = [];
-    root.querySelectorAll('.bb-pin').forEach(function (pin) { var host = pin.parentNode; if (plates.indexOf(host) < 0) plates.push(host); });
-    plates.forEach(function (host) {
-      var pins = host.querySelectorAll('.bb-pin'), list = document.createElement('ol');
-      list.className = 'bb-pinlist'; list.setAttribute('aria-hidden', 'true');
-      pins.forEach(function (pin, k) {
-        pin.querySelector('i').setAttribute('data-n', k + 1);
-        var li = document.createElement('li'); li.innerHTML = '<b>' + (k + 1) + '</b><span></span>';
-        li.lastChild.textContent = pin.textContent.trim(); list.appendChild(li);
-      });
-      var after = host.closest('.bb-hero__media, .bb-figure') || host;
-      after.parentNode.insertBefore(list, after.nextSibling);
-    });
-    root.querySelectorAll('.bb-pin').forEach(function (pin, i) {
-      var note = pin.textContent.trim();
-      pin.style.setProperty('--i', i % 8);
-      pin.setAttribute('role', 'button');
-      pin.setAttribute('tabindex', '0');
-      pin.setAttribute('aria-label', note);
-      pin.setAttribute('aria-expanded', 'false');
-      function toggle(e) {
-        if (e) { e.preventDefault(); e.stopPropagation(); }
-        var open = !pin.classList.contains('is-open');
-        pin.parentNode.querySelectorAll('.bb-pin.is-open').forEach(function (p) { p.classList.remove('is-open'); p.setAttribute('aria-expanded', 'false'); });
-        pin.classList.toggle('is-open', open);
-        pin.setAttribute('aria-expanded', open ? 'true' : 'false');
-      }
-      pin.addEventListener('click', toggle);
-      pin.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') toggle(e); });
-    });
-    document.addEventListener('click', function (e) {
-      if (e.target.closest && e.target.closest('.bb-pin')) return;
-      document.querySelectorAll('.bb-pin.is-open').forEach(function (p) { p.classList.remove('is-open'); p.setAttribute('aria-expanded', 'false'); });
-    });
-  }
-  function initRoutes(root) {
-    root.querySelectorAll('[data-bb-route]').forEach(function (fig) {
-      var pts = [].map.call(fig.querySelectorAll('.bb-pin'), function (p) {
-        return [parseFloat(p.style.left), parseFloat(p.style.top)];
-      }).filter(function (q) { return !isNaN(q[0]) && !isNaN(q[1]); });
-      var order = (fig.getAttribute('data-bb-route') || '').split(',').map(Number).filter(function (n) { return !isNaN(n) && n < pts.length; });
-      if (order.length > 1) pts = order.map(function (n) { return pts[n]; });
-      if (pts.length < 2) return;
-      var ns = 'http://www.w3.org/2000/svg';
-      var svg = document.createElementNS(ns, 'svg');
-      var ar = (getComputedStyle(fig).getPropertyValue('--ar') || '16/9').split('/').map(parseFloat);
-      var VW = 1000, VH = 1000 * (ar[1] || 9) / (ar[0] || 16);
-      svg.setAttribute('class', 'bb-route'); svg.setAttribute('viewBox', '0 0 ' + VW + ' ' + VH.toFixed(1));
-      svg.setAttribute('preserveAspectRatio', 'none'); svg.setAttribute('aria-hidden', 'true');
-      var path = document.createElementNS(ns, 'path');
-      path.setAttribute('d', pts.map(function (q, i) { return (i ? 'L' : 'M') + (q[0] * VW / 100).toFixed(1) + ' ' + (q[1] * VH / 100).toFixed(1); }).join(' '));
-      path.setAttribute('pathLength', '1');
-      svg.appendChild(path);
-      fig.insertBefore(svg, fig.querySelector('.bb-pin'));
-      if (!reduceMotion) requestAnimationFrame(function () { requestAnimationFrame(function () { svg.classList.add('is-drawn'); }); });
-      else svg.classList.add('is-drawn', 'is-still');
-    });
-    var chart = root.querySelector('.fh-chart');
-    if (chart && !reduceMotion && 'IntersectionObserver' in window) {
-      chart.classList.add('bb-route-wait');
-      var io = new IntersectionObserver(function (en) {
-        if (!en[0].isIntersecting) return;
-        io.disconnect();
-        chart.querySelectorAll('.fh-chart__lines path').forEach(function (p, i) {
-          p.setAttribute('pathLength', '1'); p.style.setProperty('--d', Math.min(i * 0.025, 0.7) + 's');
-        });
-        requestAnimationFrame(function () { chart.classList.add('bb-route-go'); });
-      }, { threshold: 0.35 });
-      io.observe(chart);
-    }
-  }
-  function initPreviews(root) {
-    if (!finePtr) return;
-    root.querySelectorAll('.bb-index a[data-bb-preview], .bb-index a[data-bb-flip]').forEach(function (a) {
-      var thumb = a.querySelector('.bb-index__thumb'); if (!thumb) return;
-      var clip = a.getAttribute('data-bb-preview'), flip = (a.getAttribute('data-bb-flip') || '').split(',').filter(Boolean);
-      var layer = null, timer = null, k = 0;
-      function start() {
-        if (!layer) {
-          if (clip) {
-            layer = document.createElement('video');
-            layer.muted = true; layer.loop = true; layer.playsInline = true; layer.preload = 'auto';
-            layer.setAttribute('muted', ''); layer.setAttribute('playsinline', ''); layer.setAttribute('aria-hidden', 'true');
-            layer.src = assetUrl(clip);
-          } else {
-            layer = document.createElement('div');
-            layer.innerHTML = flip.map(function (f) { return '<img alt="" src="' + assetUrl(f) + '">'; }).join('');
-          }
-          layer.className = 'bb-index__preview';
-          thumb.appendChild(layer);
-        }
-        thumb.classList.add('is-previewing');
-        if (clip) { var pr = layer.play(); if (pr && pr.catch) pr.catch(function () {}); }
-        else if (!reduceMotion) {
-          var imgs = layer.children; k = 0; imgs[0].classList.add('is-on');
-          clearInterval(timer);
-          timer = setInterval(function () { imgs[k].classList.remove('is-on'); k = (k + 1) % imgs.length; imgs[k].classList.add('is-on'); }, 850);
-        } else layer.children[0].classList.add('is-on');
-      }
-      function stop() {
-        thumb.classList.remove('is-previewing');
-        clearInterval(timer);
-        if (layer && clip) layer.pause();
-      }
-      a.addEventListener('mouseenter', start);
-      a.addEventListener('mouseleave', stop);
-      a.addEventListener('focus', start);
-      a.addEventListener('blur', stop);
-    });
-  }
-  function initReadout(root) {
-    if (!finePtr) return;
-    root.querySelectorAll('[data-bb-readout]').forEach(function (fig) {
-      var img = fig.querySelector('img'); if (!img) return;
-      var tag = document.createElement('span');
-      tag.className = 'bb-readout'; tag.setAttribute('aria-hidden', 'true');
-      fig.appendChild(tag);
-      fig.addEventListener('pointermove', function (e) {
-        var r = img.getBoundingClientRect();
-        var x = (e.clientX - r.left) / r.width, y = (e.clientY - r.top) / r.height;
-        if (x < 0 || y < 0 || x > 1 || y > 1) { tag.classList.remove('is-on'); return; }
-        var fr = fig.getBoundingClientRect();
-        tag.textContent = 'X ' + Math.round(x * (img.naturalWidth || 1000)) + '  Y ' + Math.round(y * (img.naturalHeight || 1000));
-        tag.style.transform = 'translate(' + (e.clientX - fr.left + 14) + 'px,' + (e.clientY - fr.top + 14) + 'px)';
-        tag.classList.add('is-on');
-      });
-      fig.addEventListener('pointerleave', function () { tag.classList.remove('is-on'); });
     });
   }
   var PF = 'bb-pf:';
@@ -525,14 +293,6 @@ window.BB_HERO={"behemoth":"behemoth","bioshock-4":"bioshock-4","lonestar":"vr-t
   function takePrefetched(name) {
     try { var t = sessionStorage.getItem(PF + name); if (t) sessionStorage.removeItem(PF + name); return t; } catch (e) { return null; }
   }
-  document.addEventListener('click', function (e) {
-    var a = e.target.closest && e.target.closest('.bb-index a, .bb-next a');
-    if (!a || reduceMotion) return;
-    var t = a.querySelector('.bb-index__title, strong');
-    document.querySelectorAll('[style*="view-transition-name"]').forEach(function (n) { n.style.viewTransitionName = ''; });
-    document.querySelectorAll('.bb-hero__inner > .bb-display, .bb-hero__inner > .bb-h1').forEach(function (h) { h.style.viewTransitionName = 'none'; });
-    if (t) t.style.viewTransitionName = 'bb-title';
-  });
   function initCine(root) {
     var pg = document.querySelector('.bb-page[data-title]');
     if (pg) document.title = pg.getAttribute('data-title');
@@ -548,36 +308,6 @@ window.BB_HERO={"behemoth":"behemoth","bioshock-4":"bioshock-4","lonestar":"vr-t
       var solid = function () { header.classList.toggle('is-solid', window.scrollY > 40 || !document.querySelector('.cine-hero')); };
       solid(); window.addEventListener('scroll', solid, { passive: true });
     }
-    root.querySelectorAll('[data-cine-reel]').forEach(function (hero) {
-      var slides = [].slice.call(hero.querySelectorAll('.cine-slide')), tabs = [].slice.call(hero.querySelectorAll('.cine-ch'));
-      var now = hero.querySelector('.cine-now'), page = hero.closest('.bb-page') || document.documentElement, i = 0, t;
-      if (!slides.length) return;
-      function go(n) {
-        slides[i].classList.remove('is-on'); tabs[i].classList.remove('is-on');
-        var v0 = slides[i].querySelector('video'); if (v0) v0.pause();
-        i = (n + slides.length) % slides.length;
-        tabs.forEach(function (b, k) { b.classList.toggle('is-done', k < i); b.setAttribute('aria-pressed', k === i ? 'true' : 'false'); });
-        slides[i].classList.add('is-on'); void tabs[i].offsetWidth; tabs[i].classList.add('is-on');
-        if (slides[i].getAttribute('data-tint')) page.style.setProperty('--bb-accent', slides[i].getAttribute('data-tint'));
-        if (now) now.textContent = tabs[i].getAttribute('data-now') || tabs[i].textContent;
-        var v = slides[i].querySelector('video'); if (v) { try { v.currentTime = 0; } catch (e) {} var p = v.play(); if (p && p.catch) p.catch(function () {}); }
-        clearTimeout(t); if (!paused) t = setTimeout(function () { go(i + 1); }, 7000);
-      }
-      var paused = reduceMotion, pause = hero.querySelector('.cine-pause');
-      function setPaused(on) {
-        paused = on; hero.classList.toggle('is-paused', on);
-        if (pause) { pause.setAttribute('aria-pressed', on ? 'true' : 'false'); pause.setAttribute('aria-label', on ? 'Play the slideshow' : 'Pause the slideshow'); }
-        var v = slides[i].querySelector('video');
-        if (on) { clearTimeout(t); if (v) v.pause(); } else { if (v) { var pp = v.play(); if (pp && pp.catch) pp.catch(function () {}); } t = setTimeout(function () { go(i + 1); }, 7000); }
-      }
-      if (pause) pause.addEventListener('click', function () { setPaused(!paused); });
-      slides.forEach(function (sl) {
-        var im = sl.classList.contains('cine-slide--pan') && sl.querySelector('img');
-        if (im && !im.complete) im.addEventListener('load', function () { im.style.animation = 'none'; void im.offsetWidth; im.style.animation = ''; }, { once: true });
-      });
-      tabs.forEach(function (b, k) { b.addEventListener('click', function () { go(k); }); });
-      go(0); if (paused) setPaused(true);
-    });
     if (reduceMotion) root.querySelectorAll('.cine-hero video[autoplay], video.cine-clip').forEach(function (v) { v.removeAttribute('autoplay'); v.pause(); });
     var touch = window.matchMedia('(hover: none)').matches;
     root.querySelectorAll('.cine-reelplayer').forEach(function (box) {
@@ -605,126 +335,6 @@ window.BB_HERO={"behemoth":"behemoth","bioshock-4":"bioshock-4","lonestar":"vr-t
       document.addEventListener('visibilitychange', function () { if (document.hidden) done(); });
     });
   }
-  function initStage(root) {
-    root.querySelectorAll('[data-bb-stage]').forEach(function (stage) {
-      var layers = [].slice.call(stage.querySelectorAll('.bb-layer[data-depth]'));
-      stage.classList.add('is-ready');
-      if (reduceMotion) return;
-      var fine = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
-      var px = 0, py = 0, tx = 0, ty = 0, sy = 0, visible = true, raf = 0;
-      var dpr = Math.min(window.devicePixelRatio || 1, 2);
-      if (fine) {
-        stage.addEventListener('pointermove', function (e) {
-          var r = stage.getBoundingClientRect();
-          tx = (e.clientX - r.left) / r.width - 0.5;
-          ty = (e.clientY - r.top) / r.height - 0.5;
-        });
-        stage.addEventListener('pointerleave', function () { tx = 0; ty = 0; });
-      }
-      var fields = [].slice.call(stage.querySelectorAll('canvas.bb-stage__motes')).map(function (canvas) {
-        var f = {
-          canvas: canvas, ctx: canvas.getContext('2d'), motes: [],
-          kind: canvas.getAttribute('data-kind') || 'glow',
-          dir: canvas.getAttribute('data-dir') || 'up',
-          scale: parseFloat(canvas.getAttribute('data-size') || '1'),
-          colors: (canvas.getAttribute('data-colors') || '#ffffff').split(',').map(function (c) { return c.trim(); })
-        };
-        var flat = f.kind === 'petal' || f.kind === 'confetti';
-        f.make = function (anywhere) {
-          var w = canvas.width, h = canvas.height, k = f.kind, s = dpr * f.scale;
-          var m = {
-            x: Math.random() * w, y: Math.random() * h, z: Math.random(),
-            r: (Math.random() * 2.2 + 0.6) * s, v: (Math.random() * 0.35 + 0.12) * dpr,
-            sway: Math.random() * Math.PI * 2, rot: Math.random() * Math.PI * 2, spin: (Math.random() - 0.5) * 0.06,
-            c: f.colors[Math.floor(Math.random() * f.colors.length)], a: Math.random() * 0.5 + 0.35, life: Math.random()
-          };
-          if (k === 'snow') { m.r = (Math.random() * 1.8 + 0.6) * s; m.v = (Math.random() * 0.6 + 0.3) * dpr * (0.5 + m.z); }
-          if (k === 'ember') { m.r = (Math.random() * 1.3 + 0.5) * s; m.v = (Math.random() * 0.9 + 0.4) * dpr; }
-          if (k === 'bubble') { m.r = (Math.random() * 4 + 1.5) * s; m.v = (Math.random() * 0.5 + 0.25) * dpr * (0.6 + m.r / 6); }
-          if (flat) { m.r = (Math.random() * 3 + 3) * s; m.v = (Math.random() * 0.6 + 0.45) * dpr; m.a = Math.random() * 0.3 + 0.6; }
-          if (k === 'dust') { m.r = (Math.random() * 1 + 0.4) * s; m.v = (Math.random() * 0.25 + 0.08) * dpr; m.a *= 0.7; }
-          if (k === 'bokeh') { m.r = (Math.random() * 26 + 14) * s; m.v = (Math.random() * 0.12 + 0.04) * dpr; m.a = Math.random() * 0.18 + 0.06; }
-          if (!anywhere) {
-            if (f.dir === 'down') m.y = -20 * s; else if (f.dir === 'side') m.x = -20 * s; else m.y = h + 20 * s;
-          }
-          return m;
-        };
-        f.size = function () {
-          canvas.width = canvas.offsetWidth * dpr; canvas.height = canvas.offsetHeight * dpr;
-          var n = parseInt(canvas.getAttribute('data-count') || '60', 10);
-          if (window.innerWidth < 760) n = Math.round(n * 0.45);
-          f.motes = [];
-          for (var i = 0; i < n; i++) f.motes.push(f.make(true));
-        };
-        f.draw = function (t) {
-          var ctx = f.ctx, w = canvas.width, h = canvas.height, k = f.kind, par = k === 'bokeh' ? 3 : 1;
-          ctx.clearRect(0, 0, w, h);
-          ctx.globalCompositeOperation = (flat || k === 'snow') ? 'source-over' : 'lighter';
-          f.motes.forEach(function (m, i) {
-            var wob = Math.sin(t / 1400 + m.sway);
-            if (f.dir === 'side') { m.x += m.v * 2.2; m.y += wob * 0.35 * dpr + 0.1 * dpr; }
-            else { m.y += m.v * (f.dir === 'down' ? 1 : -1); m.x += wob * (flat ? 0.7 : 0.25) * dpr + (k === 'snow' ? 0.15 * dpr : 0); }
-            m.rot += m.spin;
-            var pad = m.r * 5;
-            if (m.y < -pad || m.y > h + pad || m.x > w + pad || m.x < -pad) { f.motes[i] = m = f.make(false); }
-            var x = m.x + px * 40 * m.z * dpr * par, y = m.y + py * 24 * m.z * dpr * par;
-            ctx.globalAlpha = m.a;
-            if (flat) {
-              ctx.save(); ctx.translate(x, y); ctx.rotate(m.rot); ctx.scale(1, Math.abs(Math.sin(t / 500 + m.sway)) * 0.8 + 0.2);
-              ctx.fillStyle = m.c; ctx.beginPath();
-              if (k === 'petal') ctx.ellipse(0, 0, m.r, m.r * 0.55, 0, 0, Math.PI * 2); else ctx.rect(-m.r * 0.5, -m.r, m.r, m.r * 2);
-              ctx.fill(); ctx.restore(); return;
-            }
-            if (k === 'bubble') {
-              ctx.strokeStyle = m.c; ctx.lineWidth = dpr; ctx.globalAlpha = m.a * 0.7;
-              ctx.beginPath(); ctx.arc(x, y, m.r, 0, Math.PI * 2); ctx.stroke();
-              ctx.globalAlpha = m.a * 0.5; ctx.fillStyle = m.c;
-              ctx.beginPath(); ctx.arc(x - m.r * 0.35, y - m.r * 0.35, m.r * 0.22, 0, Math.PI * 2); ctx.fill(); return;
-            }
-            if (k === 'snow') {
-              ctx.fillStyle = m.c; ctx.globalAlpha = m.a * (0.4 + m.z * 0.6);
-              ctx.beginPath(); ctx.arc(x, y, m.r * (0.6 + m.z), 0, Math.PI * 2); ctx.fill(); return;
-            }
-            var rr = k === 'bokeh' ? m.r : m.r * 4;
-            if (k === 'ember') {
-              m.life += 0.004; if (m.life > 1) m.life = 0;
-              ctx.globalAlpha = m.a * Math.sin(m.life * Math.PI) * (0.7 + 0.3 * Math.sin(t / 90 + m.sway * 9));
-            } else if (k !== 'bokeh') ctx.globalAlpha = m.a * (0.6 + 0.4 * Math.sin(t / 700 + m.sway * 3));
-            var g = ctx.createRadialGradient(x, y, 0, x, y, rr);
-            g.addColorStop(0, m.c);
-            if (k === 'bokeh') g.addColorStop(0.7, m.c);
-            g.addColorStop(1, 'transparent');
-            ctx.fillStyle = g; ctx.beginPath(); ctx.arc(x, y, rr, 0, Math.PI * 2); ctx.fill();
-            if (k === 'ember') { ctx.fillStyle = '#fff3d6'; ctx.beginPath(); ctx.arc(x, y, m.r * 0.7, 0, Math.PI * 2); ctx.fill(); }
-          });
-          ctx.globalAlpha = 1;
-        };
-        return f;
-      });
-      function frame(t) {
-        raf = 0;
-        if (!visible) return;
-        px += (tx - px) * 0.05; py += (ty - py) * 0.05;
-        sy = Math.min(window.pageYOffset, window.innerHeight * 1.2);
-        layers.forEach(function (l) {
-          var d = parseFloat(l.getAttribute('data-depth')) || 0;
-          l.style.transform = 'translate3d(' + (-px * 60 * d).toFixed(1) + 'px,' + (-py * 34 * d + sy * (0.35 - d * 0.3)).toFixed(1) + 'px,0)';
-        });
-        fields.forEach(function (f) { f.draw(t); });
-        raf = requestAnimationFrame(frame);
-      }
-      if ('IntersectionObserver' in window) {
-        new IntersectionObserver(function (en) {
-          visible = en[0].isIntersecting;
-          if (visible && !raf) raf = requestAnimationFrame(frame);
-        }).observe(stage);
-      }
-      function sizeAll() { fields.forEach(function (f) { f.size(); }); }
-      sizeAll();
-      window.addEventListener('resize', sizeAll);
-      raf = requestAnimationFrame(frame);
-    });
-  }
   function initFolds(root) {
     function btn(label, open, target) {
       var b = document.createElement('button');
@@ -749,25 +359,6 @@ window.BB_HERO={"behemoth":"behemoth","bioshock-4":"bioshock-4","lonestar":"vr-t
       p.appendChild(more); p.classList.add('bb-fold');
       p.after(btn('Read more', 'Show less', p));
     });
-    root.querySelectorAll('.cine-hapt').forEach(function (h) {
-      var rows = h.querySelectorAll('.cine-hapt__row');
-      if (rows.length < 5 || h.classList.contains('cine-hapt--fold')) return;
-      h.classList.add('cine-hapt--fold');
-      h.after(btn('Show all ' + rows.length + ' curves', 'Show fewer', h));
-    });
-  }
-  function initEdgeFade(root) {
-    root.querySelectorAll('.cine-route__scroll').forEach(function (el) {
-      function update() {
-        var max = el.scrollWidth - el.clientWidth;
-        if (max < 4) { el.removeAttribute('data-fade'); return; }
-        var x = Math.abs(el.scrollLeft), a = x > 4, b = x < max - 4;
-        el.setAttribute('data-fade', a && b ? 'both' : a ? 'start' : 'end');
-      }
-      el.addEventListener('scroll', update, { passive: true });
-      if (window.ResizeObserver) new ResizeObserver(update).observe(el); else window.addEventListener('resize', update);
-      update();
-    });
   }
   function init() {
     var root = document;
@@ -777,23 +368,16 @@ window.BB_HERO={"behemoth":"behemoth","bioshock-4":"bioshock-4","lonestar":"vr-t
     initHeader();
     initLightbox(root);
     initCompare(root);
-    initMore(root);
-    initFilter(root);
     initForms(root);
-    initLive(root);
-    initNoZoom(root);
     initQuietVideos(root);
-    initStage(root);
     initHero(root);
     (window.BB_COMPONENTS || []).forEach(function (fn) {
       try { fn(root, { asset: assetUrl, reduceMotion: reduceMotion, lightbox: initLightbox }); } catch (err) { console.error(err); }
     });
-    [initCine, initTabs, initUpdated, initPins, initRoutes, initPreviews, initReadout, initEdgeFade].forEach(function (fn) {
+    [initCine, initUpdated].forEach(function (fn) {
       try { fn(root); } catch (err) { console.error(err); }
     });
   }
-  var PROJECTS = ['fh', 'bs4', 'beh', 'twd', 'lst', 'sumo', 'zoe', 'sg'];
-  window.bbAchieve = function () {};
   function initUpdated() {
     var el = document.querySelector('[data-bb-updated]');
     if (el && window.BB_UPDATED) el.textContent = 'Updated ' + window.BB_UPDATED;
@@ -883,7 +467,6 @@ window.BB_HERO={"behemoth":"behemoth","bioshock-4":"bioshock-4","lonestar":"vr-t
     { re: /\bwalker\b/, f: function (t, b) { var w = wave(t, 3.4), v = wave(t, 3.4, 0.9); return pivot(b[0] / 2, b[1], new DOMMatrix().rotateSelf(0, 0, 2.4 * w).skewXSelf(2.2 * v).scaleSelf(1, 1 + 0.008 * (1 + v))); } },
     { re: /\bsueno\b/, f: function (t, b) { var w = wave(t, 4.6); return pivot(b[0] / 2, 0.06 * b[1], new DOMMatrix().rotateSelf(0, 0, 0.8 * w).skewXSelf(1.6 * w).scaleSelf(1, 1.006 + 0.006 * w)); } },
     { re: /\bnpc\b/, f: function (t, b) { return pivot(b[0] / 2, b[1], new DOMMatrix().scaleSelf(1, 1 + 0.012 * wave(t, 3.6))); } },
-    { re: /\bwrestler\b/, f: function (t, b) { var s = wave(t, 1.4); return pivot(b[0] / 2, b[1], new DOMMatrix().translateSelf(0, -0.02 * b[1] * Math.max(0, s)).rotateSelf(0, 0, 3 * Math.sin((t / 1.4) * Math.PI * 2 + Math.PI / 2))); } },
     { re: /\breaper\b/, f: function (t, b) { return new DOMMatrix().translateSelf(0, -0.007 * b[1] * (1 - Math.cos((t / 6) * Math.PI * 2))); } },
     { re: /\b(haze|fog)\b/, f: function (t, b, i) { return new DOMMatrix().translateSelf(0.06 * b[0] * wave(t, 2 * (14 + 2 * (i % 3)), i * 3), 0); } },
     { re: /\b(sl|skel|penn|jest)\b/, f: function (t, b, i, cls) { return sgMove(t, b, cls); } }
