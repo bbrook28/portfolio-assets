@@ -1,4 +1,4 @@
-window.BB_HERO={"behemoth":"behemoth","bioshock-4":"bioshock-4","lonestar":"vr-title","maplestory-classic":"maplestory-classic","sinners-gambit":"sinners-gambit","sumo-scuffle":"sumo-scuffle","twd-retribution":"retribution","zoelie":"zoelie","wild-magic":"sumo-scuffle"};window.BB_CHROME={"header": "<a class=\"bb-skip\" href=\"#bb-main\">Skip to content</a>\n<header class=\"bb-header\" id=\"bbHeader\">\n  <div class=\"bb-header__inner\">\n    <a class=\"bb-brand\" href=\"/\"><b>Ben Brook</b><span>Level &amp; quest design</span></a>\n    <nav class=\"bb-nav\" aria-label=\"Main\">\n      <a href=\"/work\" data-path=\"/portfolio\">Work</a>\n      <a href=\"/about\" data-path=\"/about\">About</a>\n      <a href=\"/contact\" data-path=\"/contact\">Contact</a>\n      <a class=\"bb-nav__res\" href=\"https://bbrook28.github.io/portfolio-assets/resume/BenBrook_Resume.pdf\" target=\"_blank\" rel=\"noopener\">R\u00e9sum\u00e9</a>\n    </nav>\n    <button class=\"bb-burger\" type=\"button\" aria-label=\"Menu\" aria-expanded=\"false\" aria-controls=\"bbMobile\"><span></span><span></span></button>\n    <div class=\"bb-mobile\" id=\"bbMobile\">\n      <nav aria-label=\"Mobile\">\n        <a href=\"/\" data-path=\"/\">Home</a>\n        <a href=\"/work\" data-path=\"/portfolio\">Work</a>\n        <a href=\"/about\" data-path=\"/about\">About</a>\n        <a href=\"/contact\" data-path=\"/contact\">Contact</a>\n      </nav>\n      <div class=\"bb-mobile__foot\">\n        <a href=\"https://bbrook28.github.io/portfolio-assets/resume/BenBrook_Resume.pdf\" target=\"_blank\" rel=\"noopener\">R\u00e9sum\u00e9</a>\n        <a href=\"https://www.linkedin.com/in/benbrook12/\" target=\"_blank\" rel=\"noopener\">LinkedIn</a>\n        <a href=\"https://apps.apple.com/app/sumo-scuffle/id6826739085\" target=\"_blank\" rel=\"noopener\">App Store</a>\n        <a href=\"mailto:benbrookgames@gmail.com\">Email</a>\n      </div>\n    </div>\n  </div>\n</header>\n", "footer": "<footer class=\"bb-footer\">\n  <div class=\"bb-container\">\n    <span class=\"bb-footer__label\">Say hi</span>\n    <a class=\"bb-footer__mail\" href=\"mailto:benbrookgames@gmail.com\">benbrookgames<wbr>@gmail.com</a>\n    <div class=\"bb-footer__row\">\n      <span>\u00a9 <span data-bb-year>2026</span> Ben Brook \u00b7 Los Angeles</span>\n      <nav aria-label=\"Footer\">\n        <a href=\"/work\">Work</a>\n        <a href=\"/about\">About</a>\n        <a href=\"https://www.linkedin.com/in/benbrook12/\" target=\"_blank\" rel=\"noopener\">LinkedIn</a>\n        <a href=\"https://apps.apple.com/app/sumo-scuffle/id6826739085\" target=\"_blank\" rel=\"noopener\">App Store</a>\n        <a href=\"https://www.instagram.com/theoriginaldiabeto/\" target=\"_blank\" rel=\"noopener\">Instagram</a>\n      </nav>\n    </div>\n    <p class=\"bb-footer__legal\">Design documents, writing and site \u00a9 Ben Brook. Game art, footage and trademarks belong to their studios and publishers and are shown for portfolio purposes.</p>\n  </div>\n</footer>\n"};window.BB_UPDATED="December 2026";window.BB_ROUTES={"/":"home","/work":"portfolio","/about":"about","/contact":"contact","/projects/maplestory-classic":"maplestory-classic","/projects/bioshock-4":"bioshock-4","/projects/behemoth":"behemoth","/projects/the-walking-dead-saints-and-sinners-chapter-2":"twd-retribution","/projects/level-design-blockout-canceled-title":"lonestar","/projects/zoelie":"zoelie","/projects/sumo-scuffle":"sumo-scuffle","/projects/sinners-gambit":"sinners-gambit"};window.BB_ALIASES={"wild-magic": "sumo-scuffle"};window.BB_CSSV="f374c131e4";window.BB_W={"about/ben.jpg":800,"beepo/controls.jpg":1400,"beepo/puzzle-1.jpg":1800,"beepo/puzzle-2.jpg":1800,"beepo/puzzle-3.jpg":1800,"beepo/puzzle-4.jpg":1800,"beepo/puzzle-5.jpg":1800,"beepo/robots.jpg":1800,"behemoth/arch-1.jpg":2000,"behemoth/arch-2.jpg":1920,"behemoth/arch-3.jpg":1920,"behemoth/steam-1.jpg":1800,"behemoth/steam-2.jpg":1800,"behemoth/steam-3.jpg":1800,"behemoth/steam-4.jpg":1800,"behemoth/steam-5.jpg":1800,"bs4/next-wide.jpg":2760,"bsi/level-design-doc.jpg":2400,"bsi/slide-1.jpg":1500,"bsi/slide-2.jpg":1500,"bsi/slide-3.jpg":1500,"bsi/slide-4.jpg":1500,"bsi/slide-5.jpg":1500,"bsi/slide-6.jpg":1500,"bsi/slide-7.jpg":1500,"buba/shot-1.jpg":1800,"buba/shot-2.jpg":1800,"buba/shot-3.jpg":1800,"buba/shot-4.jpg":1800,"buba/shot-5.jpg":1800,"covers/beepo.jpg":1500,"covers/behemoth-boss.jpg":2000,"covers/behemoth-key.jpg":2400,"covers/bioshock.jpg":1500,"covers/bsi.jpg":1920,"covers/bubba.jpg":1920,"covers/twd.jpg":2000,"fh/maps-annotated/decayed-tunnel-3.webp":2308,"fh/maps-annotated/dilapidated-tomb.webp":2398,"fh/maps-annotated/forgotten-hollow.webp":2400,"fh/maps-annotated/hanging-gardens-of-rot.webp":2400,"fh/maps-annotated/lingering-regret.webp":2128,"fh/maps-annotated/precipice-of-darkness.webp":2400,"fh/maps/another-sanctuary.webp":2000,"fh/maps/forgotten-hollow.webp":2000,"fh/maps/hanging-gardens-of-rot.webp":2000,"fh/maps/primeval-forest-1.webp":2000,"fh/maps/someone-elses-grave.webp":1408,"fh/maps/the-end-of-fleeting-light.webp":2000,"fh/official-header.webp":1920,"level/beh/loop-poster.jpg":1280,"level/fh/loop-poster.jpg":1280,"level/flat/behemoth.jpg":1440,"level/flat/bioshock-4.jpg":1440,"level/flat/maplestory-classic.jpg":1440,"level/flat/retribution.jpg":1440,"level/flat/sinners-gambit.jpg":1440,"level/flat/sumo-scuffle.jpg":1440,"level/flat/vr-title.jpg":1440,"level/flat/zoelie.jpg":1440,"level/sumo/crowd.webp":2048,"level/sumo/dance-gawa-banzai.webp":1520,"level/sumo/dance-tomo-spin.webp":1520,"level/sumo/dance-umi-belly.webp":1520,"level/sumo/dance-yama-shiko.webp":1520,"level/twd/loop-poster.jpg":1280,"level/tx/beh-ceil.webp":1024,"level/tx/beh-floor.webp":1024,"level/tx/beh-wall.webp":1024,"level/tx/bs4-steel.webp":1024,"level/tx/fh-earth.webp":1024,"level/tx/fh-rock.webp":1024,"level/tx/sg-vault.webp":1024,"level/tx/sg-wall.webp":1024,"level/tx/sg-wood.webp":1024,"level/tx/sumo-folds.webp":1024,"level/tx/sumo-sand.webp":1024,"level/tx/sumo-wood.webp":1024,"level/tx/twd-concrete.webp":1024,"level/tx/twd-metal.webp":1024,"level/tx/twd-ply.webp":1024,"level/tx/vr-grey.webp":1024,"level/tx/zoe-boards.webp":1024,"level/tx/zoe-cobble.webp":1024,"level/tx/zoe-grass.webp":1024,"level/tx/zoe-plaster.webp":1024,"level/zoe/sueno-imag.webp":879,"level/zoe/sueno.webp":879,"lonestar/map-courthouse-gameplay.jpg":1016,"lonestar/map-courthouse-overview.jpg":1016,"lonestar/map-police-exterior.jpg":1319,"lonestar/map-police-gameplay.jpg":1325,"lonestar/map-police-overview.jpg":1319,"lonestar/map-police-tunnel.jpg":1325,"lonestar/shot-02.jpg":1920,"lonestar/shot-05.jpg":1920,"lonestar/shot-08.jpg":1920,"lonestar/shot-12.jpg":1920,"lonestar/shot-18.jpg":1920,"lonestar/shot-23.jpg":1920,"lonestar/shot-26.jpg":1920,"sg/blockout-plan.jpg":1400,"sg/card-m.jpg":1080,"sg/card.jpg":1960,"sg/case/menu-0330.png":1179,"sg/case/sin-pick-lust.png":1179,"sg/case/tabletop-box.jpg":1800,"sg/case/tabletop-dice.jpg":1800,"sg/case/tabletop-rulebook.jpg":1800,"sg/case/tabletop-sin-cards.jpg":1800,"sg/case/turn-after-roll.png":1080,"sg/case/v1-sheet.png":1990,"social/beepo.jpg":2400,"social/behemoth.jpg":2400,"social/bioshock-4.jpg":2400,"social/bioshock-infinite-redux.jpg":2400,"social/hell-my-name-is-buba.jpg":2400,"social/level-behemoth.jpg":1200,"social/level-bioshock-4.jpg":1200,"social/level-home.jpg":1200,"social/level-maplestory-classic.jpg":1200,"social/level-retribution.jpg":1200,"social/level-sinners-gambit.jpg":1200,"social/level-sumo-scuffle.jpg":1200,"social/level-vr-title.jpg":1200,"social/level-zoelie.jpg":1200,"social/lonestar.jpg":2400,"social/maplestory-classic.jpg":2400,"social/share-2026.jpg":1500,"social/share.jpg":2400,"social/sumo-scuffle.jpg":2400,"social/twd-retribution.jpg":2400,"social/wild-magic.jpg":2400,"social/zoelie.jpg":2400,"sumo/act-bowling.jpg":1600,"sumo/act-drum.jpg":1600,"sumo/act-king.jpg":1600,"sumo/act-slam.jpg":1600,"sumo/act-steal.jpg":1600,"sumo/act-winter.jpg":1600,"sumo/header.jpg":2400,"sumo/keyart.jpg":2400,"sumo/promo-keyart.jpg":1600,"sumo/promo-king.jpg":1600,"sumo/promo-stack.jpg":1600,"sumo/promo-stampede.jpg":1600,"sumo/promo-stunned.jpg":1600,"sumo/staged-climax.jpg":1600,"sumo/staged-impact.jpg":1600,"sumo/staged-knockback.jpg":1600,"sumo/store-01-feast.jpg":2400,"sumo/store-02-feast.jpg":2400,"sumo/store-03-king.jpg":2400,"sumo/store-04-keepaway.jpg":2400,"sumo/store-05-bowling.jpg":2400,"sumo/store-06-menu.jpg":2400,"sumo/trailer-v7d-poster.jpg":1280,"twd/camp-duplex-top.jpg":1530,"twd/camp-duplex.jpg":1800,"twd/camp-hotel-1.jpg":1375,"twd/camp-industrial-1-top.jpg":1390,"twd/camp-mafia-top.jpg":1388,"twd/camp-mansion-night.jpg":1500,"twd/camp-mansion-top.jpg":1501,"twd/chainsaw/add-gas.jpg":1280,"twd/chainsaw/bounce-car.jpg":1280,"twd/chainsaw/ripcord-start.jpg":1280,"twd/chainsaw/sever-bone.jpg":1280,"twd/chainsaw/sever-meat.jpg":1280,"twd/chainsaw/sever-stuck.jpg":1280,"twd/chainsaw/throttle-held.jpg":1280,"twd/eradicator-hallway.jpg":1800,"twd/exile-order-journal.jpg":840,"twd/foothold-bastion.jpg":1800,"twd/foothold-bywater.jpg":1800,"twd/foothold-hotel-balcony.jpg":1800,"twd/foothold-hotel-dining.jpg":1280,"twd/foothold-hotel-tables.jpg":1280,"twd/foothold-lumberyard-merchant.jpg":1800,"twd/foothold-memorial-lane-day.jpg":1800,"twd/foothold-memorial-lane.jpg":1800,"twd/foothold-merchant-table.jpg":1800,"twd/foothold-shallows.jpg":1800,"twd/grenade-blast.jpg":1800,"twd/grenadier-blueprint.jpg":1638,"twd/grenadier-lineup-2.jpg":1800,"twd/mission2-order-box.jpg":1080,"twd/mission2-scissors.jpg":1080,"twd/night-backpack.jpg":1800,"twd/night-body-barrels.jpg":1800,"twd/night-body-truck.jpg":1800,"twd/patricia.jpg":1600,"zoelie/1.jpg":1400,"zoelie/12.jpg":1400,"zoelie/4.jpg":1400,"zoelie/8.jpg":1400,"zoelie/blockout-1.jpg":1380,"zoelie/blockout-2.jpg":1394,"zoelie/blockout-3.jpg":1401,"zoelie/blockout-4.jpg":1392,"zoelie/concept-church.jpg":2400,"zoelie/form-bridge.jpg":1280,"zoelie/form-imagination.jpg":1200,"zoelie/glide.jpg":960,"zoelie/hero-first.jpg":1280,"zoelie/level1-alleys.jpg":1487,"zoelie/sneak.jpg":960,"zoelie/trailer-77.jpg":1280};
+window.BB_HERO={"behemoth":"behemoth","bioshock-4":"bioshock-4","lonestar":"vr-title","maplestory-classic":"maplestory-classic","sinners-gambit":"sinners-gambit","sumo-scuffle":"sumo-scuffle","twd-retribution":"retribution","zoelie":"zoelie","wild-magic":"sumo-scuffle"};window.BB_CHROME={"header": "<a class=\"bb-skip\" href=\"#bb-main\">Skip to content</a>\n<header class=\"bb-header\" id=\"bbHeader\">\n  <div class=\"bb-header__inner\">\n    <a class=\"bb-brand\" href=\"/\"><b>Ben Brook</b><span>Level &amp; quest design</span></a>\n    <nav class=\"bb-nav\" aria-label=\"Main\">\n      <a href=\"/work\" data-path=\"/portfolio\">Work</a>\n      <a href=\"/about\" data-path=\"/about\">About</a>\n      <a href=\"/contact\" data-path=\"/contact\">Contact</a>\n      <a class=\"bb-nav__res\" href=\"https://bbrook28.github.io/portfolio-assets/resume/BenBrook_Resume.pdf\" target=\"_blank\" rel=\"noopener\">R\u00e9sum\u00e9</a>\n    </nav>\n    <button class=\"bb-burger\" type=\"button\" aria-label=\"Menu\" aria-expanded=\"false\" aria-controls=\"bbMobile\"><span></span><span></span></button>\n    <div class=\"bb-mobile\" id=\"bbMobile\">\n      <nav aria-label=\"Mobile\">\n        <a href=\"/\" data-path=\"/\">Home</a>\n        <a href=\"/work\" data-path=\"/portfolio\">Work</a>\n        <a href=\"/about\" data-path=\"/about\">About</a>\n        <a href=\"/contact\" data-path=\"/contact\">Contact</a>\n      </nav>\n      <div class=\"bb-mobile__foot\">\n        <a href=\"https://bbrook28.github.io/portfolio-assets/resume/BenBrook_Resume.pdf\" target=\"_blank\" rel=\"noopener\">R\u00e9sum\u00e9</a>\n        <a href=\"https://www.linkedin.com/in/benbrook12/\" target=\"_blank\" rel=\"noopener\">LinkedIn</a>\n        <a href=\"https://apps.apple.com/app/sumo-scuffle/id6826739085\" target=\"_blank\" rel=\"noopener\">App Store</a>\n        <a href=\"mailto:benbrookgames@gmail.com\">Email</a>\n      </div>\n    </div>\n  </div>\n</header>\n", "footer": "<footer class=\"bb-footer\">\n  <div class=\"bb-container\">\n    <span class=\"bb-footer__label\">Say hi</span>\n    <a class=\"bb-footer__mail\" href=\"mailto:benbrookgames@gmail.com\">benbrookgames<wbr>@gmail.com</a>\n    <div class=\"bb-footer__row\">\n      <span>\u00a9 <span data-bb-year>2026</span> Ben Brook \u00b7 Los Angeles</span>\n      <nav aria-label=\"Footer\">\n        <a href=\"/work\">Work</a>\n        <a href=\"/about\">About</a>\n        <a href=\"https://www.linkedin.com/in/benbrook12/\" target=\"_blank\" rel=\"noopener\">LinkedIn</a>\n        <a href=\"https://apps.apple.com/app/sumo-scuffle/id6826739085\" target=\"_blank\" rel=\"noopener\">App Store</a>\n        <a href=\"https://www.instagram.com/theoriginaldiabeto/\" target=\"_blank\" rel=\"noopener\">Instagram</a>\n      </nav>\n    </div>\n    <p class=\"bb-footer__legal\">Design documents, writing and site \u00a9 Ben Brook. Game art, footage and trademarks belong to their studios and publishers and are shown for portfolio purposes.</p>\n  </div>\n</footer>\n"};window.BB_UPDATED="December 2026";window.BB_ROUTES={"/":"home","/work":"portfolio","/about":"about","/contact":"contact","/projects/maplestory-classic":"maplestory-classic","/projects/bioshock-memento-mori":"bioshock-4","/projects/behemoth":"behemoth","/projects/the-walking-dead-saints-and-sinners-chapter-2":"twd-retribution","/projects/level-design-blockout-canceled-title":"lonestar","/projects/zoelie":"zoelie","/projects/sumo-scuffle":"sumo-scuffle","/projects/sinners-gambit":"sinners-gambit"};window.BB_ALIASES={"wild-magic": "sumo-scuffle"};window.BB_CSSV="5a2afecd56";window.BB_W={"about/ben.jpg":800,"beepo/controls.jpg":1400,"beepo/puzzle-1.jpg":1800,"beepo/puzzle-2.jpg":1800,"beepo/puzzle-3.jpg":1800,"beepo/puzzle-4.jpg":1800,"beepo/puzzle-5.jpg":1800,"beepo/robots.jpg":1800,"behemoth/arch-1.jpg":2000,"behemoth/arch-2.jpg":1920,"behemoth/arch-3.jpg":1920,"behemoth/steam-1.jpg":1800,"behemoth/steam-2.jpg":1800,"behemoth/steam-3.jpg":1800,"behemoth/steam-4.jpg":1800,"behemoth/steam-5.jpg":1800,"bs4/next-wide.jpg":2760,"bsi/level-design-doc.jpg":2400,"bsi/slide-1.jpg":1500,"bsi/slide-2.jpg":1500,"bsi/slide-3.jpg":1500,"bsi/slide-4.jpg":1500,"bsi/slide-5.jpg":1500,"bsi/slide-6.jpg":1500,"bsi/slide-7.jpg":1500,"buba/shot-1.jpg":1800,"buba/shot-2.jpg":1800,"buba/shot-3.jpg":1800,"buba/shot-4.jpg":1800,"buba/shot-5.jpg":1800,"covers/beepo.jpg":1500,"covers/behemoth-boss.jpg":2000,"covers/behemoth-key.jpg":2400,"covers/bioshock-memento-mori.jpg":1500,"covers/bioshock.jpg":1500,"covers/bsi.jpg":1920,"covers/bubba.jpg":1920,"covers/twd.jpg":2000,"fh/maps-annotated/decayed-tunnel-3.webp":2308,"fh/maps-annotated/dilapidated-tomb.webp":2398,"fh/maps-annotated/forgotten-hollow.webp":2400,"fh/maps-annotated/hanging-gardens-of-rot.webp":2400,"fh/maps-annotated/lingering-regret.webp":2128,"fh/maps-annotated/precipice-of-darkness.webp":2400,"fh/maps/another-sanctuary.webp":2000,"fh/maps/forgotten-hollow.webp":2000,"fh/maps/hanging-gardens-of-rot.webp":2000,"fh/maps/primeval-forest-1.webp":2000,"fh/maps/someone-elses-grave.webp":1408,"fh/maps/the-end-of-fleeting-light.webp":2000,"fh/official-header.webp":1920,"level/beh/loop-poster.jpg":1280,"level/bs4/loop-poster.jpg":1280,"level/fh/loop-poster.jpg":1280,"level/flat/behemoth.jpg":1440,"level/flat/bioshock-4.jpg":1440,"level/flat/maplestory-classic.jpg":1440,"level/flat/retribution.jpg":1440,"level/flat/sinners-gambit.jpg":1440,"level/flat/sumo-scuffle.jpg":1440,"level/flat/vr-title.jpg":1440,"level/flat/zoelie.jpg":1440,"level/sumo/crowd.webp":2048,"level/sumo/dance-gawa-banzai.webp":1520,"level/sumo/dance-tomo-spin.webp":1520,"level/sumo/dance-umi-belly.webp":1520,"level/sumo/dance-yama-shiko.webp":1520,"level/twd/loop-poster.jpg":1280,"level/tx/beh-ceil.webp":1024,"level/tx/beh-floor.webp":1024,"level/tx/beh-wall.webp":1024,"level/tx/bs4-steel.webp":1024,"level/tx/fh-earth.webp":1024,"level/tx/fh-rock.webp":1024,"level/tx/sg-vault.webp":1024,"level/tx/sg-wall.webp":1024,"level/tx/sg-wood.webp":1024,"level/tx/sumo-folds.webp":1024,"level/tx/sumo-sand.webp":1024,"level/tx/sumo-wood.webp":1024,"level/tx/twd-concrete.webp":1024,"level/tx/twd-metal.webp":1024,"level/tx/twd-ply.webp":1024,"level/tx/vr-grey.webp":1024,"level/tx/zoe-boards.webp":1024,"level/tx/zoe-cobble.webp":1024,"level/tx/zoe-grass.webp":1024,"level/tx/zoe-plaster.webp":1024,"level/zoe/sueno-imag.webp":879,"level/zoe/sueno.webp":879,"lonestar/map-courthouse-gameplay.jpg":1016,"lonestar/map-courthouse-overview.jpg":1016,"lonestar/map-police-exterior.jpg":1319,"lonestar/map-police-gameplay.jpg":1325,"lonestar/map-police-overview.jpg":1319,"lonestar/map-police-tunnel.jpg":1325,"lonestar/shot-02.jpg":1920,"lonestar/shot-05.jpg":1920,"lonestar/shot-08.jpg":1920,"lonestar/shot-12.jpg":1920,"lonestar/shot-18.jpg":1920,"lonestar/shot-23.jpg":1920,"lonestar/shot-26.jpg":1920,"sg/blockout-plan.jpg":1400,"sg/card-m.jpg":1080,"sg/card.jpg":1960,"sg/case/menu-0330.png":1179,"sg/case/sin-pick-lust.png":1179,"sg/case/tabletop-box.jpg":1800,"sg/case/tabletop-dice.jpg":1800,"sg/case/tabletop-rulebook.jpg":1800,"sg/case/tabletop-sin-cards.jpg":1800,"sg/case/turn-after-roll.png":1080,"sg/case/v1-sheet.png":1990,"social/beepo.jpg":2400,"social/behemoth.jpg":2400,"social/bioshock-4.jpg":2400,"social/bioshock-infinite-redux.jpg":2400,"social/hell-my-name-is-buba.jpg":2400,"social/level-behemoth.jpg":1200,"social/level-bioshock-4.jpg":1200,"social/level-home.jpg":1200,"social/level-maplestory-classic.jpg":1200,"social/level-retribution.jpg":1200,"social/level-sinners-gambit.jpg":1200,"social/level-sumo-scuffle.jpg":1200,"social/level-vr-title.jpg":1200,"social/level-zoelie.jpg":1200,"social/lonestar.jpg":2400,"social/maplestory-classic.jpg":2400,"social/share-2026.jpg":1500,"social/share.jpg":2400,"social/sumo-scuffle.jpg":2400,"social/twd-retribution.jpg":2400,"social/wild-magic.jpg":2400,"social/zoelie.jpg":2400,"sumo/act-bowling.jpg":1600,"sumo/act-drum.jpg":1600,"sumo/act-king.jpg":1600,"sumo/act-slam.jpg":1600,"sumo/act-steal.jpg":1600,"sumo/act-winter.jpg":1600,"sumo/header.jpg":2400,"sumo/keyart.jpg":2400,"sumo/promo-keyart.jpg":1600,"sumo/promo-king.jpg":1600,"sumo/promo-stack.jpg":1600,"sumo/promo-stampede.jpg":1600,"sumo/promo-stunned.jpg":1600,"sumo/staged-climax.jpg":1600,"sumo/staged-impact.jpg":1600,"sumo/staged-knockback.jpg":1600,"sumo/store-01-feast.jpg":2400,"sumo/store-02-feast.jpg":2400,"sumo/store-03-king.jpg":2400,"sumo/store-04-keepaway.jpg":2400,"sumo/store-05-bowling.jpg":2400,"sumo/store-06-menu.jpg":2400,"sumo/trailer-v7d-poster.jpg":1280,"twd/camp-duplex-top.jpg":1530,"twd/camp-duplex.jpg":1800,"twd/camp-hotel-1.jpg":1375,"twd/camp-industrial-1-top.jpg":1390,"twd/camp-mafia-top.jpg":1388,"twd/camp-mansion-night.jpg":1500,"twd/camp-mansion-top.jpg":1501,"twd/chainsaw/add-gas.jpg":1280,"twd/chainsaw/bounce-car.jpg":1280,"twd/chainsaw/ripcord-start.jpg":1280,"twd/chainsaw/sever-bone.jpg":1280,"twd/chainsaw/sever-meat.jpg":1280,"twd/chainsaw/sever-stuck.jpg":1280,"twd/chainsaw/throttle-held.jpg":1280,"twd/eradicator-hallway.jpg":1800,"twd/exile-order-journal.jpg":840,"twd/foothold-bastion.jpg":1800,"twd/foothold-bywater.jpg":1800,"twd/foothold-hotel-balcony.jpg":1800,"twd/foothold-hotel-dining.jpg":1280,"twd/foothold-hotel-tables.jpg":1280,"twd/foothold-lumberyard-merchant.jpg":1800,"twd/foothold-memorial-lane-day.jpg":1800,"twd/foothold-memorial-lane.jpg":1800,"twd/foothold-merchant-table.jpg":1800,"twd/foothold-shallows.jpg":1800,"twd/grenade-blast.jpg":1800,"twd/grenadier-blueprint.jpg":1638,"twd/grenadier-lineup-2.jpg":1800,"twd/mission2-order-box.jpg":1080,"twd/mission2-scissors.jpg":1080,"twd/night-backpack.jpg":1800,"twd/night-body-barrels.jpg":1800,"twd/night-body-truck.jpg":1800,"twd/patricia.jpg":1600,"zoelie/1.jpg":1400,"zoelie/12.jpg":1400,"zoelie/4.jpg":1400,"zoelie/8.jpg":1400,"zoelie/blockout-1.jpg":1380,"zoelie/blockout-2.jpg":1394,"zoelie/blockout-3.jpg":1401,"zoelie/blockout-4.jpg":1392,"zoelie/concept-church.jpg":2400,"zoelie/form-bridge.jpg":1280,"zoelie/form-imagination.jpg":1200,"zoelie/glide.jpg":960,"zoelie/hero-first.jpg":1280,"zoelie/level1-alleys.jpg":1487,"zoelie/sneak.jpg":960,"zoelie/trailer-77.jpg":1280};
 (function () {
   'use strict';
   if (/^\/projects\/?$/.test(location.pathname)) { location.replace('/work'); return; }
@@ -451,7 +451,6 @@ window.BB_HERO={"behemoth":"behemoth","bioshock-4":"bioshock-4","lonestar":"vr-t
     return best.id;
   }
   function wave(t, period, delay) { return Math.sin(((t + (delay || 0)) / period) * Math.PI * 2); }
-  function bs4Loop(t, period, delay) { return ((t + delay) % period) / period; }
   var MOTION = [
     { re: /\b(chochin|bulb|lamp|floodlamp|chand)\b/, f: function (t, b, i, cls) { var deg = /\bchand\b/.test(cls) ? 0.7 : /\bfloodlamp\b/.test(cls) ? 0.9 : /\bbulb\b/.test(cls) ? 3.2 : 1.6, per = /\bchand\b/.test(cls) ? 18 : (i % 2 ? 13.6 : 11); return pivot(b[0] / 2, 0, new DOMMatrix().rotateSelf(0, 0, deg * wave(t, per, i * 2.4))); } },
     { re: /\bflags\b/, f: function (t, b, i) { var w = 0.6 * wave(t, 4.2 + i % 2, i * 1.7) + 0.4 * wave(t, 2.3, i); return pivot(b[0] / 2, 0, new DOMMatrix().scaleSelf(1, 1 + 0.07 * w)); } },
@@ -461,11 +460,6 @@ window.BB_HERO={"behemoth":"behemoth","bioshock-4":"bioshock-4","lonestar":"vr-t
         var x = u < 0.45 ? -1 + 2 * s(u / 0.45) : u < 0.5 ? 1 : u < 0.95 ? 1 - 2 * s((u - 0.5) / 0.45) : -1, dir = u < 0.475 || u > 0.975 ? 1 : -1;
         var walk = u % 0.5 < 0.45, rock = walk ? 2.5 * Math.sin(t * 5) : 0;
         return new DOMMatrix().translateSelf(x * 5 * b[0], walk ? -0.025 * b[1] * Math.abs(Math.sin(t * 5)) : 0).multiplySelf(pivot(b[0] / 2, 0, new DOMMatrix().scaleSelf(dir, 1))).multiplySelf(pivot(b[0] / 2, b[1], new DOMMatrix().rotateSelf(0, 0, rock))); } },
-    { re: /\bbub\b/, f: function (t, b, i, cls) { return new DOMMatrix().translateSelf(0, -0.3 * b[1] * bs4Loop(t, 3.6, /\bb2\b/.test(cls) ? 1.8 : 0)); } },
-    { re: /\bsteam\b/, f: function (t, b, i, cls) { var u = bs4Loop(t, 5, /\bs2\b/.test(cls) ? 2.5 : 0), e = 1 - (1 - u) * (1 - u), s = 0.5 + 0.8 * e; return pivot(0.08 * b[0], b[1], new DOMMatrix().translateSelf(0.08 * b[0] * e, -0.1 * b[1] * e).scaleSelf(s, s)); } },
-    { re: /\bneedle\b/, f: function (t, b) { return pivot(b[0] / 2, b[1] / 2, new DOMMatrix().rotateSelf(0, 0, 5 * wave(t, 6.5) + 2 * Math.sin(t * 11) * Math.max(0, Math.sin(t * 1.3)))); } },
-    { re: /\bdrip\b/, f: function (t, b) { var u = bs4Loop(t, 3.4, 0); if (u < 0.55) { var s = 0.35 + 0.65 * (u / 0.55); return pivot(b[0] / 2, 0, new DOMMatrix().scaleSelf(s, s)); } var f = Math.min(1, (u - 0.55) / 0.17); return new DOMMatrix().translateSelf(0, 38 * b[1] * f * f); } },
-    { re: /\bskyhook\b/, f: function (t, b) { return pivot(b[0] / 2, 0, new DOMMatrix().rotateSelf(0, 0, -2.5 * Math.cos((t / 6) * Math.PI * 2))); } },
     { re: /\bfire\b/, f: function (t, b) { return pivot(b[0] / 2, b[1], new DOMMatrix().scaleSelf(1 + 0.02 * Math.sin(t * 6.1), 1 + 0.06 * Math.sin(t * 9.3) * Math.sin(t * 3.7))); } },
     { re: /\bfly\b/, f: function (t, b, i) { var w = wave(t, i % 2 ? 2.6 : 3.2, i * 1.3); return pivot(b[0] / 2, b[1] / 2, new DOMMatrix().translateSelf(0, -0.04 * b[1] * w).rotateSelf(0, 0, 2 * w)); } },
     { re: /\bguard\b/, f: function (t, b, i) { var w = wave(t, i % 2 ? 6.1 : 5.2, i * 2); return pivot(b[0] / 2, b[1], new DOMMatrix().rotateSelf(0, 0, 0.6 * w).scaleSelf(1, 1 + 0.005 * (1 + w))); } },
@@ -517,14 +511,12 @@ window.BB_HERO={"behemoth":"behemoth","bioshock-4":"bioshock-4","lonestar":"vr-t
     if (u < 5) return -1; if (u < 9) return -0.3 + 1.6 * s((u - 5) / 4); if (u < 14) return 1.5; return 1.3 - 1.6 * s((u - 14) / 4);
   }
   function pivot(px, py, m) { return new DOMMatrix().translateSelf(px, py).multiplySelf(m).translateSelf(-px, -py); }
-  function flicker(t, cls, i) {
+  function flicker(t, cls, i, vl) {
     if (/\bshaft\b/.test(cls)) return 0.55 + 0.45 * (0.5 + 0.5 * wave(t, 14));
     if (/\bbulb\b/.test(cls)) { var u = (t + i * 3.3) % 9; return u > 6.2 && u < 6.9 ? (Math.sin(u * 47) > 0 ? 0.35 : 0.85) : 0.97 + 0.03 * Math.sin(t * 11); }
     if (/\bsl\b/.test(cls)) return sgAlpha(t, cls);
-    if (/\bbub\b/.test(cls)) return Math.sin(Math.PI * bs4Loop(t, 3.6, /\bb2\b/.test(cls) ? 1.8 : 0));
-    if (/\bsteam\b/.test(cls)) { var su = bs4Loop(t, 5, /\bs2\b/.test(cls) ? 2.5 : 0); return 0.95 * (su < 0.2 ? su / 0.2 : (1 - su) / 0.8); }
-    if (/\bdrip\b/.test(cls)) return bs4Loop(t, 3.4, 0) < 0.72 ? 1 : 0;
-    if (/\bhglow\b/.test(cls)) { var hu = (t % 7) / 7; return hu < 0.82 ? 0.95 : keys(hu, [[0.82, 0.95], [0.84, 0.3], [0.86, 0.85], [0.88, 0.2], [0.91, 0.9], [1, 0.95]]); }
+    if (/\bvglow\b/.test(cls)) return vl == null ? 0.5 : 0.25 + 0.75 * vl;
+    if (/\blglow\b/.test(cls)) { var lu = (t + i * 2.7) % 6.3; return (lu > 4.1 && lu < 4.5 ? 0.55 : 0.86) + 0.12 * Math.sin(t * 7.7 + i) * Math.sin(t * 2.9 + i * 2); }
     if (/\b(candle|cage|shroom|sconce)\b/.test(cls)) return 0.93 + 0.07 * Math.sin(t * 7.3 + i) * Math.sin(t * 3.1 + i * 2);
     return 1;
   }
@@ -624,9 +616,10 @@ window.BB_HERO={"behemoth":"behemoth","bioshock-4":"bioshock-4","lonestar":"vr-t
             var wrap = document.createElement('div'); wrap.appendChild(el);
             if (window.bbResolveAssets) window.bbResolveAssets(wrap); else el.src = asset(v.src);
             if (!el.getAttribute('src') && !el.src) el.src = asset(v.src);
-            var vv = { q: q, v: v, el: el, tex: null, fresh: false };
+            var vv = { q: q, v: v, el: el, tex: null, fresh: false, light: window.bbVideoLight(el) };
             var tick = function () { vv.fresh = true; if (el.requestVideoFrameCallback) el.requestVideoFrameCallback(tick); };
             if (el.requestVideoFrameCallback) el.requestVideoFrameCallback(tick); else el.addEventListener('timeupdate', function () { vv.fresh = true; });
+            el.addEventListener('seeked', function () { vv.fresh = true; });
             if (v.poster) { var im = new Image(); im.crossOrigin = 'anonymous'; im.onload = function () { if (!vv.tex) vv.tex = texture(im); }; im.src = el.poster || asset(v.poster); }
             r.vids.push(vv);
           });
@@ -715,6 +708,7 @@ window.BB_HERO={"behemoth":"behemoth","bioshock-4":"bioshock-4","lonestar":"vr-t
           if (!vv.tex) return;
           var R = vv.v.r, uv = [0, 0, 1, 1];
           if (vv.vw && vv.v.fit !== 'fill') {  var ra = R[2] / R[3], va = vv.vw / vv.vh; if (va > ra) { var s = ra / va; uv = [(1 - s) / 2, 0, s, 1]; } else { var s2 = va / ra; uv = [0, (1 - s2) / 2, 1, s2]; } }
+          vv.light.sample();
           var mt = vv.v.mask && r.tex[vv.v.mask];
           if (mt) { gl.activeTexture(gl.TEXTURE1); gl.bindTexture(gl.TEXTURE_2D, mt); gl.activeTexture(gl.TEXTURE0); gl.uniform1f(U.mk, 1); }
           draw(vv.q, room.multiply(new DOMMatrix(vv.q.m)), it.alpha, vv.tex, R, uv);
@@ -723,6 +717,7 @@ window.BB_HERO={"behemoth":"behemoth","bioshock-4":"bioshock-4","lonestar":"vr-t
         gl.disable(gl.POLYGON_OFFSET_FILL);
         gl.depthMask(false);
         rest.sort(function (a, b) { var d = a.z - b.z; return Math.abs(d) < 1 ? a.i - b.i : d; });
+        var vl = r.vids.length && !r.vids[0].el.paused ? r.vids[0].light.level() : null;
         rest.forEach(function (p) {
           var q = p.q, m = p.m, rect = q.r;
           if (q.gate === 'split') rect = [q.r[0] + q.side * g * 1.04 * q.half, q.r[1], q.r[2], q.r[3]];
@@ -731,7 +726,7 @@ window.BB_HERO={"behemoth":"behemoth","bioshock-4":"bioshock-4","lonestar":"vr-t
           if (q.gate && g >= 1) return;
           var uv = null;
           if (q.sheet) { var sc = q.sheet[0], sr = q.sheet[1], fr = Math.floor(time * q.sheet[3] + p.i * 5) % q.sheet[2]; uv = [(fr % sc) / sc, Math.floor(fr / sc) / sr, 1 / sc, 1 / sr]; }
-          draw(q, m, it.alpha * flicker(time, q.cls, p.i), p.tx, rect, uv, q.alt && r.tex[q.alt]);
+          draw(q, m, it.alpha * flicker(time, q.cls, p.i, vl), p.tx, rect, uv, q.alt && r.tex[q.alt]);
         });
         gl.depthMask(true);
       });
@@ -742,6 +737,25 @@ window.BB_HERO={"behemoth":"behemoth","bioshock-4":"bioshock-4","lonestar":"vr-t
     return { canvas: cv, resize: resize, load: load, unload: unload, ready: ready, has: has, playing: playing, frame: frame, variant: function () { return variant; } };
   }
   window.bbLevelGL = { create: create };
+  window.bbVideoLight = function (video) {
+    var cv = document.createElement('canvas'), g = null, y = null, lo = 1, hi = 0, last = -1, failed = false;
+    cv.width = cv.height = 4;
+    return {
+      sample: function () {
+        if (failed || video.readyState < 2) return;
+        var now = performance.now(); if (now - last < 60) return; last = now;
+        try {
+          if (!g) g = cv.getContext('2d', { willReadFrequently: true });
+          g.drawImage(video, 0, 0, 4, 4);
+          var d = g.getImageData(0, 0, 4, 4).data, s = 0;
+          for (var k = 0; k < 64; k += 4) s += 0.2126 * d[k] + 0.7152 * d[k + 1] + 0.0722 * d[k + 2];
+          y = s / (16 * 255);
+          lo = Math.min(y, lo + (y - lo) * 0.004); hi = Math.max(y, hi + (y - hi) * 0.004);
+        } catch (e) { failed = true; y = null; if (window.console) console.error('video light unreadable (needs CORS): ' + (video.currentSrc || video.src), e && e.message); }
+      },
+      level: function () { return y == null ? null : Math.max(0, Math.min(1, (y - lo) / Math.max(hi - lo, 0.04))); }
+    };
+  };
 })();
 (function () {
   'use strict';
@@ -758,6 +772,7 @@ window.BB_HERO={"behemoth":"behemoth","bioshock-4":"bioshock-4","lonestar":"vr-t
   function pad2(n) { return (n < 10 ? '0' : '') + n; }
   var FX = {
     snow: { n: 60 },
+    blizzard: { n: 80 },
     petal: { n: 30 },
     dust: { n: 70, rgb: '255,215,140', rise: 0.000012, size: 3 },
     spore: { n: 48, rgb: '150,235,120', rise: 0.000016, size: 2.4 },
@@ -768,7 +783,7 @@ window.BB_HERO={"behemoth":"behemoth","bioshock-4":"bioshock-4","lonestar":"vr-t
   function makeFx(cv, kind, scale) {
     var cfg = FX[kind];
     if (!cfg) return function () {};
-    var ps = [], i;
+    var ps = [], i, T = 0;
     var glow = null;
     if (cfg.rgb) { // one soft dot, drawn once and stamped for every particle
       glow = document.createElement('canvas'); glow.width = glow.height = 64;
@@ -781,12 +796,20 @@ window.BB_HERO={"behemoth":"behemoth","bioshock-4":"bioshock-4","lonestar":"vr-t
       var c = cv.getContext('2d'), W = cv.width, H = cv.height;
       var k = W / 1600 * (window.devicePixelRatio > 1 ? 1.4 : 1);
       c.clearRect(0, 0, W, H); c.globalAlpha = 1;
+      T += dt;
+      var gust = kind === 'blizzard' ? 0.75 + 0.35 * Math.sin(T * 0.00041) + 0.2 * Math.sin(T * 0.00113 + 1.3) : 0;
+      if (kind === 'blizzard') c.lineCap = 'round';
       for (var j = 0; j < ps.length; j++) {
         var p = ps[j];
         if (kind === 'snow') {
           p.y += dt * 0.000024 * (1 + p.z * 1.5); p.x += dt * 0.000009 * (Math.sin(p.a += dt * 0.0006) + 0.4);
           c.fillStyle = 'rgba(235,242,255,' + (0.18 + 0.32 * p.z) + ')';
           c.beginPath(); c.arc(p.x * W, p.y * H, (0.8 + p.z * 1.8) * k, 0, 7); c.fill();
+        } else if (kind === 'blizzard') {
+          var vx = 0.00016 * (0.45 + p.z) * gust, vy = 0.00003 * (0.6 + p.z) + 0.00002 * Math.sin(p.a += dt * 0.002);
+          p.x += dt * vx; p.y += dt * vy;
+          c.strokeStyle = 'rgba(228,238,255,' + (0.1 + 0.3 * p.z) + ')'; c.lineWidth = (0.6 + 1.3 * p.z) * k;
+          c.beginPath(); c.moveTo(p.x * W, p.y * H); c.lineTo((p.x - vx * 45) * W, (p.y - vy * 45) * H); c.stroke();
         } else if (kind === 'petal') {
           p.y += dt * 0.00004 * (1 + p.z); p.x += dt * 0.00002 * Math.sin(p.a += dt * 0.0015);
           c.save(); c.translate(p.x * W, p.y * H); c.rotate(p.a);
@@ -825,8 +848,24 @@ window.BB_HERO={"behemoth":"behemoth","bioshock-4":"bioshock-4","lonestar":"vr-t
     if (window.bbResolveAssets) window.bbResolveAssets(sec);
     var vids = Array.prototype.slice.call(sec.querySelectorAll('video'));
     vids.forEach(function (v) { v.muted = true; v.setAttribute('preload', 'none'); });
+    videoGlow(sec, vids[0]);
     return { el: sec, cam: cam, rig: rig, cv: cv, vids: vids, fx: makeFx(cv, t.getAttribute('data-fx') || 'none', extraClass === 'lv-int--hero' ? 0.35 : 1),
       dk: num(t.getAttribute('data-depth'), 0.8), D: 0 };
+  }
+  function videoGlow(sec, v) {
+    var glows = Array.prototype.slice.call(sec.querySelectorAll('.vglow'));
+    if (!glows.length || !v || !window.bbVideoLight) return;
+    var light = window.bbVideoLight(v), gen = 0, set = function (o) { glows.forEach(function (g) { g.style.opacity = o; }); };
+    var run = function (my) {
+      var tick = function () {
+        if (my !== gen || v.paused) return;
+        light.sample(); var l = light.level(); if (l != null) set((0.25 + 0.75 * l).toFixed(3));
+        if (v.requestVideoFrameCallback) v.requestVideoFrameCallback(tick); else requestAnimationFrame(tick);
+      };
+      tick();
+    };
+    v.addEventListener('play', function () { run(++gen); });
+    v.addEventListener('pause', function () { set(''); });
   }
   function phoneLoop(box, id, asset) {
     if (!id || !window.IntersectionObserver || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
